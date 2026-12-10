@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Majlis &amp; Makers</title>
+<meta name="description" content="Book hands-on heritage workshops with Al Dhafra cultivator families at Liwa Festival, build handmade gift boxes for your company, and plan team retreats in Al Dhafra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm and hospitable: an invitation into a family majlis in Al Dhafra
+   IDEA a woven Sadu textile: each section is a band, separated by Sadu strips
+   PICTURE a family tent on the Liwa dunes at dusk, dallah and cups on a Sadu rug
+   COLOUR cream ground, coffee ink, saffron buttons, rose-clay cards, cardamom tags
+   TYPE Reem Kufi (geometric Kufic) for headings + Readex Pro for text, Arabic and Latin
+   LAYOUT laptop: title over the sky of a full-width scene, then full-width bands; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#FBF5EC,#1D1511);--ink:light-dark(#5B3A29,#F3E6D3);--mut:light-dark(#7D5D49,#CDB9A2);--card:light-dark(#F4E2D8,#2A1F19);--sand:light-dark(#F8EBD6,#36271B);--sand2:light-dark(#F2DEBF,#45321F);--tex:light-dark(rgba(196,128,30,.09),rgba(243,230,211,.055));--duneln:light-dark(rgba(196,140,84,.55),rgba(232,184,120,.45));--line:light-dark(#E6CFC2,#46352B);--bar:light-dark(#5B3A29,#140E0B);--ic:light-dark(#5B3A29,#E9D7C0);--wool:light-dark(#FBF5EC,#E9D7C0);--saf:#D99A2B;--onsaf:#3A2418;--car:light-dark(#8A9A5B,#A3B36F);--cari:light-dark(#55622B,#C6D493);--rose:#C98B78;--sadu:light-dark(#5B3A29,#3A2418);--sky:light-dark(#F5CFA0,#1C1626);--d1:light-dark(#EFD0A2,#3A2A24);--d2:light-dark(#E3B377,#2F221C);--d3:light-dark(#D29A63,#251B15);--tent:light-dark(#4A2E20,#0F0A08);--leaf:light-dark(#6F8248,#56663A);--trunk:light-dark(#7A5233,#4A3426);--date:light-dark(#6B3A1F,#B0683D);--sun:light-dark(#F2B54A,#EFE3CF);--star:light-dark(transparent,#F3E6D3);--err:light-dark(#A1381F,#F19B83);--smoke:light-dark(rgba(125,93,73,.38),rgba(225,214,202,.5));--metal:light-dark(#4A3226,#3A2A22);--metal2:light-dark(#6B4A36,#4D392D);--pond:light-dark(#79BFC4,#22404D);--flap:light-dark(#6A4430,#2A1C15);--brass:#9C6614;--starln:light-dark(transparent,#0F0A08)}
+:root[data-theme=light]{color-scheme:light!important}:root[data-theme=dark]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Readex Pro",system-ui,sans-serif;word-spacing:.1em;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi","Readex Pro",sans-serif;font-weight:700;line-height:1.15;letter-spacing:.01em;word-spacing:.1em;margin:0;text-wrap:balance}
+[lang=ar] h1,[lang=ar] h2,[lang=ar] h3{letter-spacing:0;line-height:1.3}
+[lang=ar] body,[lang=ar] :is(h1,h2,h3,.brand,.price b,.figs b,.crow b,.pkn b,.pkp b,.est,.ut caption,.step output,.tot b,.foot b,.av),.lang[lang=ar]{font-family:"IBM Plex Sans Arabic","Readex Pro",system-ui,sans-serif}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:21px}p{margin:0}
+.band{padding-block:clamp(40px,5vw,76px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mut);max-width:62ch;margin-top:10px;font-size:17px}.sample{font-size:13px;color:var(--mut);margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;border:2px solid transparent;font-family:inherit;font-weight:600;font-size:16px;line-height:1.2;cursor:pointer;text-decoration:none;background:var(--saf);color:var(--onsaf);text-align:center}
+.btn.ghost{background:transparent;border-color:currentColor;color:var(--ink)}.btn:hover{filter:brightness(1.06)}.btn:active{transform:translateY(1px)}.btn.off{opacity:.5}
+:focus-visible{outline:3px solid var(--saf);outline-offset:3px}
+input,select,textarea{font-family:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px;width:100%}
+label{font-weight:500;font-size:15px;display:grid;gap:6px}fieldset{border:0;padding:0;margin:0}legend{font-weight:500;font-size:15px;margin-bottom:8px;padding:0}
+.ico{width:56px;height:56px;flex:none;border-radius:16px;padding:6px;background:var(--bg)}
+.sadu{display:block;width:100%;height:26px}
+/* sand-dune edges between sections: the next section's colour rises as two dune layers over the previous one */
+.dune{display:block;width:100%;height:clamp(34px,6vw,84px);background:var(--from)}.dune.flip{transform:scaleX(-1)}
+.dune .df{fill:var(--to)}.dune .db{fill:color-mix(in srgb,var(--to) 62%,var(--d1))}
+/* dune ridges: a thin sand-coloured line along each crest so the edge reads in both themes */
+.dune .dcr,.dune .dcb{fill:none;stroke:var(--duneln);stroke-width:2;vector-effect:non-scaling-stroke}.dune .dcb{opacity:.5}
+.sandy{background:linear-gradient(180deg,var(--sand),var(--sand2))}
+/* faint Sadu texture over every section: a woven diamond and zigzag tile, coloured by --tex so it follows the theme */
+.band{position:relative;isolation:isolate}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--tex);
+-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='40'%3E%3Cpath d='M28 6l13 14-13 14-13-14zM28 13l-6 7 6 7 6-7z' fill-rule='evenodd'/%3E%3Cpath d='M0 15l5 5-5 5zM56 15l-5 5 5 5z'/%3E%3Cpath d='M0 1.5l7 4 7-4 7 4 7-4 7 4 7-4 7 4 7-4M0 38.5l7-4 7 4 7-4 7 4 7-4 7 4 7-4 7 4' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E") 0 0/56px 40px repeat;
+mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='40'%3E%3Cpath d='M28 6l13 14-13 14-13-14zM28 13l-6 7 6 7 6-7z' fill-rule='evenodd'/%3E%3Cpath d='M0 15l5 5-5 5zM56 15l-5 5 5 5z'/%3E%3Cpath d='M0 1.5l7 4 7-4 7 4 7-4 7 4 7-4 7 4 7-4M0 38.5l7-4 7 4 7-4 7 4 7-4 7 4 7-4 7 4' fill='none' stroke='black' stroke-width='1.6'/%3E%3C/svg%3E") 0 0/56px 40px repeat}
+.fb{fill:var(--ic)}.fs{fill:var(--saf)}.fr{fill:var(--rose)}.fw{fill:var(--wool)}.fg{fill:var(--leaf)}.fd{fill:var(--date)}.fq{fill:var(--sadu)}.fd1{fill:var(--d1)}.fd2{fill:var(--d2)}.fd3{fill:var(--d3)}.fk{fill:var(--tent)}.fbr{fill:var(--brass)}
+.sb{stroke:var(--ic)}.ss{stroke:var(--saf)}.sr{stroke:var(--rose)}.sw{stroke:var(--wool)}.sg{stroke:var(--leaf)}.sd{stroke:var(--date)}.sm{stroke:var(--mut)}.sd3{stroke:var(--d3)}.sk{stroke:var(--tent)}.sbr{stroke:var(--brass)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<pattern id="sadu" width="40" height="26" patternUnits="userSpaceOnUse"><rect width="40" height="26" class="fq"/><path d="M0 0l5 5 5-5 5 5 5-5 5 5 5-5 5 5 5-5z" class="fs"/><path d="M0 26l5-5 5 5 5-5 5 5 5-5 5 5 5-5 5 5z" class="fs"/><path d="M20 6l9 7-9 7-9-7z" class="fw"/><path d="M20 9.5l4.5 3.5-4.5 3.5-4.5-3.5z" class="fr"/><path d="M0 9l4 4-4 4zM40 9l-4 4 4 4z" class="fw"/></pattern>
+<pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" class="fd2"/><path d="M0 10L10 0" class="sd3" stroke-width="2"/><path d="M0 0l3 3M7 7l3 3" class="sd3" stroke-width="1.2"/></pattern>
+<linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD98A"/><stop offset="1" stop-color="#D99A2B"/></linearGradient>
+<symbol id="i-sadu" viewBox="0 0 48 48"><rect x="6" y="5" width="36" height="5" rx="2.5" class="fr"/><rect x="9" y="10" width="30" height="31" rx="2" class="fb"/><path d="M9 17h30v8H9z" class="fs"/><path d="M13 22l4-3 4 3 4-3 4 3 4-3 4 3" fill="none" class="sb" stroke-width="2"/><path d="M12 34l4-4 4 4 4-4 4 4 4-4 4 4" fill="none" class="sw" stroke-width="2.4"/><path d="M14 41v4M20 41v4M26 41v4M32 41v4" class="sb" stroke-width="2"/></symbol>
+<g id="dl"><path d="M13 43.5H31L30 42C35 40.5 35.5 34 29.5 30.5C27 29 26 28 26.2 27C26.5 25 30.5 24.5 30.5 22.2L27.5 20.2H16.5L13.5 22.2C13.5 24.5 17.5 25 17.8 27C18 28 17 29 14.5 30.5C8.5 34 9 40.5 14 42Z"/><path d="M30.5 38C37 37 41 31 41.5 22C41.8 17 43 14 46 12C43.5 12.5 41.5 14.5 39.5 18C38.2 24 35.5 30 29.5 33Z"/><path d="M16 21C9 20.5 5 24 6 29C6.8 33 10 35.5 14 35.5L14.5 33C11.5 33 9 31.5 8.6 28.6C8 25 11 23.3 16 23.5Z"/><path d="M16.2 20.4H27.8V18.4H16.2Z"/><path d="M17 18.6C17 14.5 20 12.6 22 10.4C24 12.6 27 14.5 27 18.6Z"/><path d="M21.2 11V8.2H22.8V11Z"/><circle cx="22" cy="7.4" r="1.7"/><path d="M22 2.4L23.1 6H20.9Z"/></g>
+<symbol id="i-coffee" viewBox="0 0 48 48"><use href="#dl" class="fbr sbr" stroke-width="2" stroke-linejoin="round"/><use href="#dl" class="fs"/><path d="M17.8 27H26.2M14 22.6H30M10.6 37.4H31M17.4 16.2H26.6" fill="none" stroke-width=".9" class="sbr"/></symbol>
+<symbol id="i-dates" viewBox="0 0 48 48"><ellipse cx="17" cy="23" rx="5" ry="7.5" transform="rotate(-25 17 23)" class="fd"/><ellipse cx="27" cy="20" rx="5" ry="7.5" transform="rotate(10 27 20)" class="fd"/><ellipse cx="34" cy="25" rx="5" ry="7.5" transform="rotate(35 34 25)" class="fd"/><path d="M6 27h36c-1 9-8 15-18 15S7 36 6 27z" class="fr"/><path d="M10 33h28" class="sw" stroke-width="1.6" stroke-dasharray="3 3" fill="none"/></symbol>
+<symbol id="i-tray" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" class="fs"/><circle cx="24" cy="24" r="14" fill="none" class="sb" stroke-width="2" stroke-dasharray="4 3"/><circle cx="24" cy="24" r="8.5" fill="none" class="sr" stroke-width="3"/><circle cx="24" cy="24" r="3" class="fb"/></symbol>
+<symbol id="i-burner" viewBox="0 0 48 48"><path d="M24 14c-4-3 3-5-1-9" fill="none" class="sm" stroke-width="2"/><path d="M13 18h22l-4 8H17z" class="fr"/><path d="M19 26h10l2 10H17z" class="fs"/><path d="M14 36h20l2 6H12z" class="fr"/><path d="M19 31h10" class="sb" stroke-width="1.6"/></symbol>
+<symbol id="i-talli" viewBox="0 0 48 48"><path d="M8 24c4-6 8-6 12 0s8 6 12 0 8-6 12 0" fill="none" class="ss" stroke-width="4"/><path d="M8 24c4 6 8 6 12 0s8-6 12 0 8 6 12 0" fill="none" class="sr" stroke-width="4"/><circle cx="6" cy="24" r="3" class="fb"/><circle cx="42" cy="24" r="3" class="fb"/></symbol>
+<symbol id="i-sweets" viewBox="0 0 48 48"><circle cx="16" cy="23" r="6" class="fs"/><circle cx="27" cy="20" r="6" class="fs"/><circle cx="34" cy="26" r="5.5" class="fs"/><path d="M11 20c6 4 14-4 23 2" fill="none" class="sd" stroke-width="2.2"/><path d="M6 27h36c-1 9-8 15-18 15S7 36 6 27z" class="fr"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 48 48"><path d="M15 5h18v38l-9-7-9 7z" class="fb"/><path d="M24 10l5 5-5 5-5-5z" class="fs"/><path d="M24 22l5 5-5 5-5-5z" class="fr"/></symbol>
+<symbol id="i-pot" viewBox="0 0 48 48"><path d="M18 6h12v4c6 3 10 9 10 16 0 9-7 16-16 16S8 35 8 26c0-7 4-13 10-16z" class="fr"/><path d="M16 6h16" class="sb" stroke-width="3"/><path d="M11 23h26" class="sb" stroke-width="2" stroke-dasharray="3 3"/><path d="M12 30l4-3 4 3 4-3 4 3 4-3 4 3 4-3" fill="none" class="sw" stroke-width="2"/></symbol>
+<symbol id="i-palm" viewBox="0 0 48 48"><path d="M10 42C18 30 26 18 40 6" fill="none" class="sb" stroke-width="2.5"/><path d="M15 34l-9-3M19 28l-10-5M23 23l-9-8M28 17l-6-9M33 12l-2-8M17 33l6 7M21 27l9 5M26 21l10 2M31 15l9-1" class="sg" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="i-tent" viewBox="0 0 48 48"><path d="M3 38l7-15 14-3 14 3 7 15z" class="fb"/><path d="M15 38l2-10h14l2 10z" class="fs"/><path d="M9 25h30v3H9z" class="fr"/><path d="M24 28v10" class="sb" stroke-width="2"/></symbol>
+<symbol id="i-box" viewBox="0 0 48 48"><path d="M8 20h32v22H8z" class="fs"/><path d="M6 14h36v7H6z" class="fr"/><path d="M21 14h6v28h-6z" class="fb"/><path d="M24 14c-3-6-10-8-11-4s7 4 11 4c4 0 12 0 11-4s-8-2-11 4z" fill="none" class="sb" stroke-width="2"/></symbol>
+<symbol id="star" viewBox="-10 -10 20 20"><path d="M0-10Q1.5-1.5 10 0Q1.5 1.5 0 10Q-1.5 1.5-10 0Q-1.5-1.5 0-10Z"/></symbol>
+<symbol id="rays" viewBox="-10 -10 20 20"><path d="M4.6-4.6l2.2-2.2M4.6 4.6l2.2 2.2M-4.6 4.6l-2.2 2.2M-4.6-4.6l-2.2-2.2" fill="none" stroke-width="1.1" stroke-linecap="round" style="stroke:var(--star)"/><circle cy="-9" r=".9"/><circle cx="9" r=".9"/><circle cy="9" r=".9"/><circle cx="-9" r=".9"/></symbol>
+<symbol id="eagle" viewBox="-52 -14 104 30"><path d="M0-7C2-7 3-5 3.5-3C10-5 18-9 28-10C36-11 42-11 46-10.5L50-9.5L46-8L49.5-6.5L45-5.5L48-3.5L43-3C36-1 26 0 18 1.5C12 2.5 7 3.5 5 5L8 12L0 13L-8 12L-5 5C-7 3.5-12 2.5-18 1.5C-26 0-36-1-43-3L-48-3.5L-45-5.5L-49.5-6.5L-46-8L-50-9.5L-46-10.5C-42-11-36-11-28-10C-18-9-10-5-3.5-3C-3-5-2-7 0-7Z"/></symbol>
+<g id="palm"><path d="M0 0C-6-50 6-110 4-170" fill="none" stroke-width="13" stroke-linecap="round" style="stroke:var(--trunk)"/><path d="M-4-30l10-6M-3-60l10-6M-1-90l10-6M1-120l10-6M3-148l9-6" stroke-width="2.5" class="sd3"/><path d="M4-170C40-190 80-180 104-150C76-164 40-168 4-170Z" class="fg"/><path d="M4-170C-30-192-72-184-98-154C-68-166-34-170 4-170Z" class="fg"/><path d="M4-170C30-150 52-120 58-88C40-118 24-140 4-170Z" class="fg"/><path d="M4-170C-22-150-46-122-54-92C-34-120-18-142 4-170Z" class="fg"/><path d="M4-170C10-200 30-222 56-230C34-212 20-194 4-170Z" class="fg"/><path d="M4-170C-4-200-22-220-48-226C-28-210-14-192 4-170Z" class="fg"/><circle cx="12" cy="-156" r="5" class="fd"/><circle cx="19" cy="-150" r="5" class="fd"/><circle cx="7" cy="-149" r="5" class="fd"/></g>
+</defs></svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--bar);color:#FBF5EC}
+.navin{max-width:1240px;margin-inline:auto;display:flex;align-items:center;gap:6px 18px;padding:8px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font:700 21px/1 "Reem Kufi",sans-serif;margin-inline-end:auto;min-height:44px}
+.brand svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:#F3E6D3;text-decoration:none;padding:10px 12px;border-radius:999px;white-space:nowrap;font-size:15px}
+.links a:hover{background:rgba(251,245,236,.12)}
+.lang{min-height:42px;padding:6px 18px;border-radius:999px;border:1.5px solid #D99A2B;background:transparent;color:#FBF5EC;font-family:"Readex Pro",sans-serif;font-weight:600;font-size:15px;cursor:pointer}
+.theme{width:42px;height:42px;flex:none;display:grid;place-items:center;padding:0;border-radius:50%;border:1.5px solid rgba(251,245,236,.35);background:transparent;cursor:pointer}
+.theme svg{width:20px;height:20px}
+.theme:hover{background:rgba(251,245,236,.12)}
+@media(max-width:860px){.links{order:3;width:100%}}
+@media(max-width:480px){.navin{column-gap:8px}.brand{font-size:19px;gap:8px}.lang{padding:6px 12px}}
+</style>
+<header class="nav"><div class="navin">
+<a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#FBF5EC"/><use href="#i-coffee" x="3.2" y="5.2" width="38.4" height="38.4"/></svg><span data-t="brand">Majlis &amp; Makers</span></a>
+<nav class="links" aria-label="Sections"><a href="#makers" data-t="n2">Cultivators</a><a href="#workshops" data-t="n1">Workshops</a><a href="#gifts" data-t="n3">Gift boxes</a><a href="#retreats" data-t="n4">Retreats</a><a href="#team" data-t="n5">Our team</a></nav>
+<button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="#FBF5EC"/></svg></button><button class="lang" id="lang" type="button" lang="ar">عربي</button>
+</div></header>
+
+<style>
+.hero{position:relative;background:linear-gradient(180deg,var(--sky) 0%,color-mix(in srgb,var(--sky) 55%,var(--d1)) 100%);min-height:clamp(600px,58vw,720px);min-height:max(min(clamp(600px,58vw,calc(500px + 16.5vw)),max(460px,calc(100svh - 64px))),var(--need,0px));overflow:hidden}
+.hero-t{position:relative;z-index:1;max-width:1240px;margin-inline:auto;padding:clamp(40px,6vw,84px) max(5vw,16px) 24px}
+.hero h1{font-size:clamp(38px,5.2vw,62px);max-width:20ch}
+.hero .lead{max-width:44ch;color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hn{margin-top:14px;font-size:14px;color:var(--mut)}
+.scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+[dir=rtl] .scene{transform:scaleX(-1)}
+.steam{animation:steam 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+.hero-t{pointer-events:none}.hero-t a,.hero-t button,.hero-t h1,.hero-t p{pointer-events:auto}.hn{max-width:fit-content}
+.tentG{cursor:pointer;outline:none}.tentG:focus-visible .fk{stroke:var(--saf);stroke-width:4}
+/* tent door: open by day and closed at night; hover closes it by day and opens it at night; click, tap or Enter flips the resting state (.alt) */
+.tentG{--door:scaleX(.14)}.tentG.alt{--door:none}
+:root[data-theme=dark] .tentG{--door:none}:root[data-theme=dark] .tentG.alt{--door:scaleX(.14)}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .tentG{--door:none}:root:not([data-theme]) .tentG.alt{--door:scaleX(.14)}}
+@media(hover:hover){.tentG:hover{--door:none}:root[data-theme=dark] .tentG:hover{--door:scaleX(.14)}}
+@media(hover:hover) and (prefers-color-scheme:dark){:root:not([data-theme]) .tentG:hover{--door:scaleX(.14)}}
+.flapL,.flapR{transform-box:fill-box;transform:var(--door);transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.flapL{transform-origin:left center}.flapR{transform-origin:right center}
+.flap{fill:var(--flap)}.pond{fill:var(--pond)}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:fl 1.1s ease-in-out infinite alternate}.f2{animation-duration:.8s}.f3{animation-duration:1.4s}
+@keyframes fl{0%{transform:scale(1,1)}50%{transform:scale(.88,1.16)}100%{transform:scale(1.06,.86)}}
+.smoke path{fill:none;stroke-width:4;stroke-linecap:round;stroke:var(--smoke);opacity:0;transform-box:fill-box;transform-origin:bottom;animation:smoke 4.5s ease-out infinite}
+.smoke .sm2{animation-delay:-1.5s}.smoke .sm3{animation-delay:-3s}
+@keyframes smoke{0%{opacity:0;transform:translateY(10px)}30%{opacity:.85}100%{opacity:0;transform:translateY(-16px)}}
+@media(prefers-reduced-motion:reduce){.smoke path{opacity:.6;transform:translateY(-14px)}.smoke .sm2{opacity:.45}.smoke .sm3{opacity:.35}}
+:root[data-theme=dark] .fon{display:none}:root:not([data-theme=dark]) .foff{display:none}
+:root[data-theme=dark] .stars .stb{animation:tw 3.6s ease-in-out infinite}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .fon{display:none}:root:not([data-theme]) .foff{display:inline}:root:not([data-theme]) .stars .stb{animation:tw 3.6s ease-in-out infinite}}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.2}}
+.st .hit{fill:transparent}
+.st .stb,.st .ry{transform-box:fill-box;transform-origin:center;transition:transform .35s ease,opacity .35s ease}
+.st .ry{opacity:0;transform:scale(.4)}
+.st .stb{stroke:var(--starln)}
+/* eagles soar in the daytime sky only */
+.egl{transform-box:fill-box;transform-origin:center;animation:soar 9s ease-in-out infinite}
+.egl.eg2{animation-duration:11s;animation-delay:-4s}.egl.eg3{animation-duration:13s;animation-delay:-8s}
+@keyframes soar{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(16px,-7px) rotate(-4deg)}}
+:root[data-theme=dark] .eagles{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) .eagles{display:none}}
+.scene .stars .st:hover .stb{transform:scale(1.8);filter:drop-shadow(0 0 3px #FFE7A8);animation:spark 1.1s ease-in-out infinite}
+.scene .stars .st:hover .ry{opacity:1;transform:none;animation:ray 1.1s ease-out infinite}
+@keyframes spark{0%,100%{transform:scale(1.8) rotate(0)}50%{transform:scale(2.3) rotate(45deg)}}
+@keyframes ray{0%{opacity:0;transform:scale(.6)}35%{opacity:1}100%{opacity:0;transform:scale(1.3)}}
+.shoot{opacity:0}.hero.shooting .shoot{animation:shoot 1.4s ease-out 1}
+@keyframes shoot{0%{opacity:0;transform:translate(240px,40px)}15%{opacity:1}100%{opacity:0;transform:translate(640px,170px)}}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-14px)}}
+@media(min-width:901px) and (max-height:820px){.hero-t{padding-top:28px}.hero h1{font-size:clamp(38px,4vw,48px);max-width:22ch}.hero .lead{max-width:58ch}.ctas{margin-top:18px}}
+@media(max-width:900px){.hero{min-height:0}.hero-t{padding-bottom:270px}}
+@media(max-width:600px){.hero h1{font-size:34px;max-width:none}.hero-t{padding-top:28px}.ctas .btn{padding-inline:18px}}
+</style>
+<section class="hero" id="top">
+<div class="hero-t">
+<h1 data-t="h1">Learn traditional craft from the families who cultivate it</h1>
+<p class="lead" data-t="hl">Hands-on workshops at Liwa Festival, then company gifts and team retreats all year. Run by Al Dhafra families and young co-op managers.</p>
+<div class="ctas"><a class="btn" href="#workshops" data-t="c1">Book a workshop</a><a class="btn ghost" href="#gifts" data-t="c2">Build a gift box</a></div>
+<p class="hn" data-t="hn">Workshops run during Liwa Festival, 11 December to 2 January.</p>
+</div>
+<svg class="scene" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" role="group" aria-label="A family camp on the Liwa dunes: a tent, palm trees, and a coffee pot on a brazier beside a plate of dates on a Sadu rug">
+<g class="stars" id="stars1" style="fill:var(--star);opacity:calc(.85 + .15*var(--sp,0))"></g>
+<g class="stars" id="stars2" style="fill:var(--star);opacity:var(--sp,0)"></g>
+<line class="shoot" x1="0" y1="0" x2="70" y2="22" stroke-width="2.5" stroke-linecap="round" style="stroke:var(--star)"/>
+<g class="sunG"><circle cx="1000" cy="180" r="118" style="fill:var(--saf);opacity:.16"/><circle cx="1000" cy="180" r="64" style="fill:var(--sun)"/></g>
+<g class="eagles fb" style="opacity:.85"><g transform="translate(742 266) scale(.66)"><use class="egl" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(858 228) scale(.5) rotate(-8)"><use class="egl eg2" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(1135 245) scale(.42) rotate(6)"><use class="egl eg3" href="#eagle" x="-52" y="-14" width="104" height="30"/></g></g>
+<path d="M0 470C140 430 300 440 450 462C600 484 700 438 860 430C1010 422 1110 450 1200 444V640H0Z" class="fd1"/>
+<g transform="translate(-80 0)"><use href="#palm" transform="translate(1040 548) scale(.86)"/><use href="#palm" transform="translate(1232 552) scale(.92)"/><use href="#palm" transform="translate(1112 550)"/><use href="#palm" transform="translate(1188 562) scale(.72)"/><use href="#palm" transform="translate(1150 570) scale(.56)"/></g>
+<path d="M0 530C180 490 360 498 540 516C720 534 860 500 1020 498C1110 497 1160 506 1200 512V640H0Z" class="fd2"/>
+<g class="fg"><circle cx="282" cy="530" r="9"/><circle cx="294" cy="525" r="11"/><circle cx="307" cy="531" r="8"/><circle cx="462" cy="531" r="7"/><circle cx="473" cy="527" r="9"/><circle cx="536" cy="530" r="8"/><circle cx="549" cy="524" r="11"/><circle cx="562" cy="530" r="9"/></g>
+<ellipse cx="440" cy="541" rx="178" ry="13" class="pond"/><path d="M300 537h40M478 544h52M566 538h26" stroke-width="2" stroke-linecap="round" class="sw" style="opacity:.55"/>
+<path d="M266 550l-5-13M271 551v-15M276 550l5-12M512 556l-3-10M517 557l1-12M522 556l4-9M603 548l-4-12M608 549l1-14M613 548l5-11" fill="none" stroke-width="2.6" stroke-linecap="round" class="sg"/>
+<g class="tentG" id="tent" tabindex="0" role="button" aria-label="Open or close the tent door" transform="translate(-60 0)">
+<path d="M748 490L690 566M1012 490L1078 566" stroke-width="2.5" class="sk"/>
+<path d="M700 562L748 490L880 476L1012 490L1060 562Z" class="fk"/>
+<path d="M782 562L796 514H964L978 562Z" fill="url(#glow)"/>
+<path d="M800 552h50v10h-50zM910 552h50v10h-50z" class="fr"/><path d="M852 549h56v13h-56z" class="fs"/>
+<path d="M846 510v12" stroke-width="1.5" class="sk"/><rect x="839" y="522" width="14" height="18" rx="4" style="fill:#FFE7A8"/><path d="M839 528h14" stroke-width="1.5" class="sk"/>
+<g class="flapL"><path d="M796 514H880V562H782Z" class="flap"/><path d="M877 516V560" stroke-width="3" class="ss"/></g>
+<g class="flapR"><path d="M880 514H964L978 562H880Z" class="flap"/><path d="M883 516V560" stroke-width="3" class="ss"/></g>
+<rect x="760" y="498" width="240" height="12" class="fs"/><path d="M760 504l10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6 10-6 10 6" fill="none" stroke-width="2" class="sk"/>
+<path d="M800 514V562M880 510V562M960 514V562" stroke-width="5" class="sk"/>
+</g>
+<path d="M0 586C240 560 460 570 640 580C840 592 1000 570 1200 576V640H0Z" class="fd3"/>
+<g transform="translate(-110 0)">
+<polygon points="250,592 680,592 650,630 220,630" fill="url(#sadu)"/>
+<path d="M226 630v6M242 630v6M258 630v6M274 630v6M290 630v6M306 630v6M322 630v6M338 630v6M354 630v6M370 630v6M386 630v6M402 630v6M418 630v6M434 630v6M450 630v6M466 630v6M482 630v6M498 630v6M514 630v6M530 630v6M546 630v6M562 630v6M578 630v6M594 630v6M610 630v6M626 630v6M642 630v6" stroke-width="2" class="sd3"/>
+<ellipse cx="292" cy="608" rx="40" ry="10.5" class="fw"/><path d="M252 608a40 10.5 0 0 0 80 0" fill="none" stroke-width="2.5" class="ss"/>
+<g class="fd"><ellipse cx="276" cy="602" rx="7.5" ry="4.4" transform="rotate(-15 276 602)"/><ellipse cx="291" cy="600" rx="7.5" ry="4.4" transform="rotate(10 291 600)"/><ellipse cx="306" cy="603" rx="7.5" ry="4.4" transform="rotate(-8 306 603)"/><ellipse cx="283" cy="607" rx="7.5" ry="4.4" transform="rotate(20 283 607)"/><ellipse cx="299" cy="608" rx="7.5" ry="4.4" transform="rotate(-20 299 608)"/></g>
+<g class="fon"><circle cx="488" cy="560" r="48" style="fill:#F2B54A;opacity:.22"/></g>
+<g class="fon" transform="translate(488 572) scale(1.4) translate(-488 -572)"><path class="fl" d="M460 572c-6-10 2-18 0-30c9 8 13 17 7 30z" style="fill:#E8672A"/><path class="fl f2" d="M514 572c-4-12 4-17 2-28c9 8 11 19 4 28z" style="fill:#F2A33A"/><path class="fl f3" d="M469 572c-2-8 4-12 4-21c6 6 8 15 4 21z" style="fill:#F7C65A"/><path class="fl f2" d="M505 572c-2-8 4-12 4-19c5 6 6 13 3 19z" style="fill:#E8672A"/></g>
+<use href="#i-coffee" x="440" y="486" width="96" height="96"/>
+<path d="M450 572h76l-6 18h-64z" style="fill:var(--metal)"/><path d="M445 566h86v7h-86z" style="fill:var(--metal2)"/><path d="M462 589v8M514 589v8" stroke-width="4" style="stroke:var(--metal)"/>
+<g class="fon" style="fill:#F26B2A"><circle cx="452" cy="566" r="3"/><circle cx="462" cy="565" r="2.5" style="fill:#F7C65A"/><circle cx="516" cy="565" r="2.8"/><circle cx="525" cy="566" r="2.4" style="fill:#F7C65A"/></g>
+<g class="foff"><circle cx="452" cy="566" r="3" style="fill:#7A3A26"/><circle cx="462" cy="565" r="2.5" style="fill:#5A4038"/><circle cx="516" cy="565" r="2.8" style="fill:#7A3A26"/><circle cx="525" cy="566" r="2.4" style="fill:#5A4038"/></g>
+<g class="smoke"><path d="M462 548c-8-14 8-22 0-38c-8-14 6-24 0-36"/><path class="sm2" d="M516 546c8-14-6-22 2-36c8-14-6-24 2-36"/><path class="sm3" d="M490 528c-6-12 6-20 0-32"/></g>
+<path class="steam" d="M535 506c-7-10 7-15 0-25c-7-10 5-15 0-22" fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--mut)"/>
+<ellipse cx="603" cy="611" rx="54" ry="9.5" class="fs"/><path d="M549 611a54 9.5 0 0 0 108 0" fill="none" stroke-width="2.5" class="sbr"/>
+<g class="fw"><path d="M560 598h22l-3 13h-16z"/><path d="M592 600h22l-3 13h-16z"/><path d="M624 598h22l-3 13h-16z"/></g>
+<path d="M560 598h22M592 600h22M624 598h22" stroke-width="3" class="ss"/>
+</g>
+</svg>
+</section>
+<svg class="sadu" aria-hidden="true"><rect width="100%" height="26" fill="url(#sadu)"/></svg>
+
+<style>
+.seasons{background:var(--card)}
+.sg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.ssn{display:flex;gap:14px;align-items:flex-start}
+.ssn h3{margin:2px 0 6px}
+.when{font-size:14px;color:var(--cari);font-weight:600}
+.ssn p:last-child{color:var(--mut)}
+@media(max-width:760px){.sg3{grid-template-columns:1fr;gap:22px}}
+</style>
+<section class="band seasons" aria-label="How Majlis and Makers works through the year"><div class="wrap sg3">
+<div class="ssn"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sadu"/></svg><div><p class="when" data-t="s1a">December to January</p><h3 data-t="s1b">Festival workshops</h3><p data-t="s1c">Visitors book hands-on sessions with cultivator families at Liwa Festival.</p></div></div>
+<div class="ssn"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-box"/></svg><div><p class="when" data-t="s2a">All year</p><h3 data-t="s2b">Company gift boxes</h3><p data-t="s2c">Companies order handmade boxes for National Day, Ramadan and Eid.</p></div></div>
+<div class="ssn"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-tent"/></svg><div><p class="when" data-t="s3a">February to November</p><h3 data-t="s3b">Team retreats</h3><p data-t="s3c">Schools and companies spend a day or a night in Al Dhafra with our cultivators.</p></div></div>
+</div></section>
+<svg class="dune" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--card);--to:var(--sand)"><path class="db" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22V60H0Z"/><path class="df" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40V60H0Z"/><path class="dcb" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22"/><path class="dcr" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40"/></svg>
+
+<style>
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.mcard{background:var(--bg);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.mtop{display:flex;gap:14px;align-items:center}
+.av{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--rose);color:#3A2418;font:700 24px/1 "Reem Kufi",sans-serif;outline:3px dashed var(--saf);outline-offset:4px;margin:6px}
+.mcard>p{font-size:15px}
+.sup{color:var(--mut);font-size:14px!important}.sup b{color:var(--ink);font-weight:600}
+.youth{background:color-mix(in srgb,var(--car) 26%,var(--bg))}
+.youth .av{background:var(--car);outline-color:var(--bar)}
+.roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.roles .tag{background:var(--bg)}
+@media(max-width:1060px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mgrid{grid-template-columns:1fr}}
+</style>
+<section class="band makers sandy" id="makers"><div class="wrap">
+<h2 data-t="mh">Meet the cultivators</h2>
+<p class="lead" data-t="ml">Families and young people from across Al Dhafra. Every booking and every box pays them directly.</p>
+<div class="mgrid" id="mgrid"></div>
+</div></section>
+<svg class="dune" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--sand2);--to:var(--bg)"><path class="db" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30V60H0Z"/><path class="df" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46V60H0Z"/><path class="dcb" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30"/><path class="dcr" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46"/></svg>
+
+<style>
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.wcard{background:var(--card);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 3px 0 var(--line)}
+.wtop{display:flex;gap:14px;align-items:center}
+.wpic{display:block;width:calc(100% + 40px);max-width:none;margin:-20px -20px 0;aspect-ratio:4/3;object-fit:cover;border-radius:22px 22px 0 0;background:var(--line)}
+.by{color:var(--mut);font-size:15px}
+.wmeta{display:flex;flex-wrap:wrap;gap:6px}
+.tag{display:inline-block;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--car) 24%,transparent);color:var(--cari);font-size:14px;white-space:nowrap}
+.wfoot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px}
+.price b{font:700 24px "Reem Kufi",sans-serif;white-space:nowrap}.price span{color:var(--mut);font-size:14px}
+@media(max-width:980px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="workshops"><div class="wrap">
+<h2 data-t="wh">Workshops at Liwa Festival</h2>
+<p class="lead" data-t="wl">Small groups, led by the cultivators themselves. Pick a workshop, then a day and time, and send the booking on WhatsApp.</p>
+<div class="wgrid" id="wgrid"></div>
+<p class="sample" data-t="samp1">Sample cultivators, prices and WhatsApp number for our Tatweer Hackathon pilot.</p>
+</div></section>
+<svg class="dune flip" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--bg);--to:var(--sand)"><path class="db" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22V60H0Z"/><path class="df" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40V60H0Z"/><path class="dcb" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22"/><path class="dcr" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40"/></svg>
+
+<style>
+.gb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"ctl pic" "ctl quote";gap:22px 32px;margin-top:28px;align-items:start}
+.gctl{grid-area:ctl;display:grid;gap:22px}.gpic{grid-area:pic}.gq{grid-area:quote}
+.gpic,.gq{background:var(--card);border-radius:24px;padding:20px;display:grid;gap:14px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.presets>span{font-weight:500;font-size:15px;margin-inline-end:4px}
+.pchip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-family:inherit;font-size:15px;cursor:pointer}
+.pchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.item{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1.5px solid var(--line);border-radius:16px;cursor:pointer;font-weight:400;min-height:64px}
+.item:has(input:checked){border-color:var(--saf);background:color-mix(in srgb,var(--saf) 13%,var(--bg))}
+.item input,.ck input{width:20px;height:20px;min-height:0;flex:none;accent-color:#B47817;margin:0}
+.item .ico{width:42px;height:42px;padding:3px;background:transparent}
+.item .pic{width:48px;height:48px;flex:none;border-radius:10px;object-fit:cover;background:var(--line)}
+.item small{display:block;color:var(--mut);font-size:13px}
+.item>span{flex:1}
+.item b{flex:none;margin-inline-start:auto;white-space:nowrap;font-weight:600}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;background:transparent}
+.tiers{font-size:14px;color:var(--mut);margin-top:-12px}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:400;font-size:16px;cursor:pointer}
+.ck em{font-style:normal;color:var(--mut);margin-inline-start:auto;white-space:nowrap;flex:none}.ck>span{flex:1}
+.boxart{width:100%;height:auto;display:block;max-height:250px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.figs span{display:block;font-size:14px;color:var(--mut)}
+.figs b{font:700 clamp(26px,3vw,34px)/1.1 "Reem Kufi",sans-serif;white-space:nowrap}
+.lines{display:grid;grid-template-columns:auto auto;gap:4px 12px;margin:0;font-size:15px}
+.lines dd{margin:0;text-align:end;white-space:nowrap}.lines dt{color:var(--mut)}
+.split .bar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--line);margin:8px 0 10px}
+.split .bar i{display:block;height:100%}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 12px;font-size:15px}
+.leg span:nth-child(3n+2),.leg span:nth-child(3n){text-align:end;white-space:nowrap}
+.swt{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:8px;vertical-align:-1px}
+.sph{font-size:18px}
+.err{color:var(--err);font-size:15px}.err:empty{display:none}
+.msg{display:grid;gap:10px}.msg[hidden]{display:none}.msg textarea{font-size:14px;resize:vertical}.help{font-size:14px;color:var(--mut)}.help b{white-space:nowrap}
+.gbar{display:none}
+@media(max-width:900px){.gb{grid-template-columns:1fr;grid-template-areas:"pic" "ctl" "quote"}.gbar{display:flex;position:sticky;bottom:0;z-index:5;justify-content:space-between;gap:12px;margin:16px calc(-1*max(5vw,16px)) 0;padding:12px max(5vw,16px);background:var(--bar);color:#FBF5EC;font-weight:600}}
+@media(max-width:560px){.items,.row2{grid-template-columns:1fr}}
+</style>
+<section class="band sandy" id="gifts"><div class="wrap">
+<h2 data-t="gh">Build a gift box for your team</h2>
+<p class="lead" data-t="gl">Handmade in Al Dhafra and packed by our youth co-op. Pick what goes in, see the price change, then request a quote.</p>
+<div class="gb">
+<div class="gctl">
+<div class="presets"><span data-t="gp">Start from</span><div class="presets" id="g-pre"></div></div>
+<fieldset><legend data-t="gi">What goes in the box</legend><div class="items" id="g-items"></div></fieldset>
+<label><span data-t="gq">Number of boxes</span><input id="g-qty" type="number" min="5" max="2000" step="5" value="150" inputmode="numeric"></label>
+<input id="g-qr" type="range" min="5" max="600" step="5" value="150" aria-label="Number of boxes">
+<p class="tiers" data-t="tiers">Minimum 5 boxes. 5% off from 50 boxes, 10% from 150, 15% from 300. Free delivery from 100 boxes.</p>
+<fieldset><legend data-t="gx">Finishing touches</legend>
+<label class="ck"><input type="checkbox" id="g-logo"><span data-t="x1">Card with your company logo</span><em data-p="3"></em></label>
+<label class="ck"><input type="checkbox" id="g-ribbon"><span data-t="x2">Sadu ribbon in your company colours</span><em data-p="5"></em></label>
+<label class="ck"><input type="checkbox" id="g-name"><span data-t="x3">Each person's name on their box</span><em data-p="4"></em></label>
+</fieldset>
+<fieldset><legend data-t="gdl">Delivery</legend>
+<label class="ck"><input type="checkbox" id="g-fast"><span data-t="x4">Fast delivery: ready in about half the time</span><em data-p="10" data-box></em></label>
+</fieldset>
+</div>
+<div class="gpic">
+<svg class="boxart" id="boxart" viewBox="0 0 360 230" role="img" aria-label="Preview of your gift box"></svg>
+<p class="err" id="g-empty" role="status"></p>
+<div class="figs"><div><span data-t="r-per">Per box</span><b id="g-per"></b></div><div><span data-t="r-tot">Total</span><b id="g-tot"></b></div></div>
+<dl class="lines" id="g-lines"></dl>
+<div class="split"><h3 class="sph" data-t="sph">Where the money goes</h3><div class="bar" id="g-bar"></div><div class="leg" id="g-leg"></div></div>
+</div>
+<div class="gq">
+<label><span data-t="qf0">Subject</span><input id="q-sub" data-ph="qf0-ph" placeholder="For example: National Day gifts for our staff"></label>
+<label><span data-t="qf1">Company</span><input id="q-co" autocomplete="organization"></label>
+<div class="row2"><label><span data-t="qf2">Your name</span><input id="q-name" autocomplete="name"></label><label><span data-t="qf3">Phone or email</span><input id="q-ct"></label></div>
+<p class="err" id="q-err" role="alert"></p>
+<a class="btn" id="q-send" href="#" target="_blank" rel="noopener" data-t="qbtn">Request a quote on WhatsApp</a>
+<div class="msg" id="q-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, copy this message and send it to</span> <b class="wanum"></b></p><textarea id="q-msg" readonly rows="7"></textarea><button type="button" class="btn ghost" data-copy="q-msg" data-t="copy">Copy message</button></div>
+</div>
+</div>
+<div class="gbar" id="gbar" aria-live="polite"></div>
+<p class="sample" data-t="samp2">Sample items and prices. Final quotes depend on stock and the cultivators' time.</p>
+</div></section>
+<svg class="dune" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--sand2);--to:var(--card)"><path class="db" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30V60H0Z"/><path class="df" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46V60H0Z"/><path class="dcb" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30"/><path class="dcr" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46"/></svg>
+
+<style>
+.retreats{background:var(--card)}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;margin-top:28px;align-items:start}
+.pk{display:grid;gap:12px}
+.pkc{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:16px;border-radius:20px;background:var(--bg);border:2px solid transparent;cursor:pointer;font-weight:400}
+.pkc:has(input:checked){border-color:var(--saf)}
+.pkc input{position:absolute;opacity:0;width:1px;height:1px}
+.pkc:has(input:focus-visible){outline:3px solid var(--saf);outline-offset:3px}
+.pkc .ico{width:48px;height:48px;background:var(--card)}
+.rpic{grid-column:1/-1;display:block;width:calc(100% + 32px);max-width:none;margin:-16px -16px 4px;aspect-ratio:2/1;object-fit:cover;border-radius:18px 18px 0 0;background:var(--line)}
+.pkn b{display:block;font:700 19px/1.2 "Reem Kufi",sans-serif}.pkn small,.pkp small{color:var(--mut);font-size:14px}
+.pkp{text-align:end}.pkp b{display:block;font:700 20px/1.2 "Reem Kufi",sans-serif;white-space:nowrap}
+.pkc ul{grid-column:2/4;margin:0;padding-inline-start:18px;color:var(--mut);font-size:15px}
+.rform{background:var(--bg);border-radius:24px;padding:20px;display:grid;gap:14px}
+.est{font:700 22px/1.3 "Reem Kufi",sans-serif}
+.note{font-size:14px;color:var(--cari)}.note:empty{display:none}
+@media(max-width:900px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section class="band retreats" id="retreats"><div class="wrap">
+<h2 data-t="rh">Bring your team to Al Dhafra</h2>
+<p class="lead" data-t="rl">From February to November our cultivators host companies, schools and universities. From June to September, sessions run in the evening and indoors.</p>
+<div class="rgrid">
+<div class="pk" id="r-pk" role="radiogroup" aria-label="Retreat packages"></div>
+<form class="rform" id="r-form" novalidate>
+<label><span data-t="rf1">Organisation</span><input id="r-org" autocomplete="organization"></label>
+<div class="row2"><label><span data-t="rf2">Type</span><select id="r-type"></select></label><label><span data-t="rf3">Group size</span><input id="r-size" type="number" min="1" max="200" value="25" inputmode="numeric"></label></div>
+<div class="row2"><label><span data-t="rf4">Preferred month</span><select id="r-mon"></select></label><label><span data-t="rf5">Contact number</span><input id="r-ct" type="tel" inputmode="tel" autocomplete="tel"></label></div>
+<p class="est" id="r-est"></p>
+<p class="note" id="r-note"></p>
+<p class="err" id="r-err" role="alert"></p>
+<a class="btn" id="r-send" href="#" target="_blank" rel="noopener" data-t="rbtn">Send enquiry on WhatsApp</a>
+<div class="msg" id="r-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, copy this message and send it to</span> <b class="wanum"></b></p><textarea id="r-msg" readonly rows="7"></textarea><button type="button" class="btn ghost" data-copy="r-msg" data-t="copy">Copy message</button></div>
+</form>
+</div>
+<p class="sample" data-t="samp3">Sample packages and prices.</p>
+</div></section>
+<svg class="dune" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--card);--to:var(--sand)"><path class="db" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22V60H0Z"/><path class="df" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40V60H0Z"/><path class="dcb" d="M0 34C150 14 300 10 450 24C600 38 760 8 920 16C1040 22 1120 30 1200 22"/><path class="dcr" d="M0 46C180 30 340 28 520 40C700 52 860 30 1020 34C1110 36 1160 42 1200 40"/></svg>
+
+<style>
+.sform{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:28px;max-width:1000px}
+.sform .full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;position:relative;font-weight:400}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;min-height:44px;align-items:center;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;white-space:nowrap}
+.chip input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip input:focus-visible+span{outline:3px solid var(--saf);outline-offset:2px}
+.sform .btn{justify-self:start}
+@media(max-width:700px){.sform{grid-template-columns:1fr}}
+</style>
+<section class="band survey sandy" id="survey"><div class="wrap">
+<h2 data-t="sv">Quick visitor survey</h2>
+<p class="lead" data-t="svl">Five questions that help us test the idea. Your answers reach our team on WhatsApp.</p>
+<form class="sform" id="sform" novalidate>
+<fieldset><legend data-t="q1">Would you book a workshop like this outside the festival season?</legend><div class="chips">
+<label class="chip"><input type="radio" name="sq1" value="y"><span data-t="a-y">Yes</span></label><label class="chip"><input type="radio" name="sq1" value="m"><span data-t="a-m">Maybe</span></label><label class="chip"><input type="radio" name="sq1" value="n"><span data-t="a-n">No</span></label></div></fieldset>
+<label><span data-t="q2">Which craft interests you most?</span><select id="sq2"></select></label>
+<fieldset><legend data-t="q3">What would you pay for a two-hour workshop?</legend><div class="chips">
+<label class="chip"><input type="radio" name="sq3" value="1"><span data-t="p1">Under AED 100</span></label><label class="chip"><input type="radio" name="sq3" value="2"><span data-t="p2">AED 100 to 150</span></label><label class="chip"><input type="radio" name="sq3" value="3"><span data-t="p3">AED 150 to 200</span></label><label class="chip"><input type="radio" name="sq3" value="4"><span data-t="p4">Over AED 200</span></label></div></fieldset>
+<fieldset><legend data-t="q4">Would your company or school buy handmade gifts from Al Dhafra?</legend><div class="chips">
+<label class="chip"><input type="radio" name="sq4" value="y"><span data-t="a-y">Yes</span></label><label class="chip"><input type="radio" name="sq4" value="m"><span data-t="a-m">Maybe</span></label><label class="chip"><input type="radio" name="sq4" value="n"><span data-t="a-n">No</span></label><label class="chip"><input type="radio" name="sq4" value="x"><span data-t="a-x">Not sure</span></label></div></fieldset>
+<label><span data-t="q5">Where are you visiting from?</span><select id="sq5"><option value="ad" data-t="f1">Abu Dhabi city</option><option value="dh" data-t="f2">Al Dhafra</option><option value="dx" data-t="f3">Dubai</option><option value="sh" data-t="f4">Sharjah</option><option value="oe" data-t="f5">Another emirate</option><option value="ou" data-t="f6">Outside the UAE</option></select></label>
+<div class="full msg" style="display:grid;gap:12px">
+<p class="err" id="s-err" role="alert"></p>
+<a class="btn" id="s-send" href="#" target="_blank" rel="noopener" data-t="svbtn">Send answers on WhatsApp</a>
+<div class="msg" id="s-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, copy this message and send it to</span> <b class="wanum"></b></p><textarea id="s-msg" readonly rows="7"></textarea><button type="button" class="btn ghost" data-copy="s-msg" data-t="copy">Copy message</button></div>
+</div>
+</form>
+</div></section>
+<svg class="dune flip" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true" style="--from:var(--sand2);--to:var(--bg)"><path class="db" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30V60H0Z"/><path class="df" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46V60H0Z"/><path class="dcb" d="M0 20C130 30 260 38 420 26C590 12 700 14 860 28C1000 40 1100 22 1200 30"/><path class="dcr" d="M0 40C160 50 300 52 470 42C640 30 780 36 940 46C1060 52 1140 44 1200 46"/></svg>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:28px}
+.tcard{background:var(--card);border-radius:22px;padding:22px 16px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.tcard .av{margin-bottom:6px}
+.tcard .by{font-size:15px}
+@media(max-width:1060px){.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.tgrid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="team"><div class="wrap">
+<h2 data-t="tmh">Meet the team</h2>
+<p class="lead" data-t="tml">The five of us who designed and built Majlis &amp; Makers for the Tatweer Hackathon 2026.</p>
+<div class="tgrid" id="tgrid"></div>
+</div></section>
+
+<style>
+.foot{background:var(--bar);color:#F3E6D3;padding:32px max(5vw,16px) 40px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+.foot b{font:700 22px "Reem Kufi",sans-serif;color:#FBF5EC}
+.foot p{font-size:15px}
+</style>
+<svg class="sadu" aria-hidden="true"><rect width="100%" height="26" fill="url(#sadu)"/></svg>
+<footer class="foot"><div class="wrap">
+<div><b data-t="brand">Majlis &amp; Makers</b><p data-t="ft1">A Tatweer Hackathon 2026 project from Al Dhafra.</p></div>
+<p><span data-t="ft2">WhatsApp:</span> <span class="wanum" dir="ltr"></span></p>
+</div></footer>
+
+<style>
+dialog{border:0;border-radius:24px;padding:0;width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(30,20,10,.35)}
+dialog::backdrop{background:rgba(29,21,17,.6)}
+.dlgf{display:grid;gap:14px;padding:22px}
+.dhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.x{min-height:42px;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:6px 16px;font-family:inherit;font-size:15px;cursor:pointer}
+.ppl{display:flex;justify-content:space-between;align-items:center;font-weight:500;font-size:15px}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.step output{min-width:2ch;text-align:center;font:700 22px "Reem Kufi",sans-serif}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1.5px dashed var(--line);padding-top:12px}
+.tot b{font:700 28px "Reem Kufi",sans-serif;white-space:nowrap}
+</style>
+<dialog id="dlg" aria-labelledby="dlg-h">
+<form class="dlgf" id="bkf" novalidate>
+<div class="dhead"><div><h3 id="dlg-h"></h3><p class="by" id="dlg-by"></p></div><button type="button" class="x" id="dlg-x" data-t="d-close">Close</button></div>
+<label><span data-t="d-date">Day</span><select id="bk-date"></select></label>
+<fieldset><legend data-t="d-time">Time</legend><div class="chips" id="bk-times"></div></fieldset>
+<div class="ppl"><span data-t="d-ppl">People</span><div class="step"><button type="button" id="bk-minus" aria-label="Fewer people">−</button><output id="bk-n">2</output><button type="button" id="bk-plus" aria-label="More people">+</button></div></div>
+<label><span data-t="d-name">Your name</span><input id="bk-name" autocomplete="name"></label>
+<label><span data-t="d-phone">Your phone</span><input id="bk-phone" type="tel" inputmode="tel" autocomplete="tel"></label>
+<label><span data-t="d-note">Note (optional)</span><input id="bk-note"></label>
+<div class="tot"><span data-t="d-total">Total</span><b id="bk-total"></b></div>
+<p class="err" id="bk-err" role="alert"></p>
+<a class="btn" id="bk-send" href="#" target="_blank" rel="noopener" data-t="d-send">Send booking on WhatsApp</a>
+<div class="msg" id="bk-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, copy this message and send it to</span> <b class="wanum"></b></p><textarea id="bk-msg" readonly rows="7"></textarea><button type="button" class="btn ghost" data-copy="bk-msg" data-t="copy">Copy message</button></div>
+</form>
+</dialog>
+
+<script>
+{
+const WA='971500000000',WA_TXT='+971 50 000 0000';
+const $=id=>document.getElementById(id);
+const AR={brand:'مجلس وصُنّاع',n1:'الورش',n2:'رُعاة الحِرَف',n3:'صناديق الهدايا',n4:'رحلات الفرق',n5:'فريقنا',
+h1:'تعلّم الحرفة التقليدية من الأسر التي ترعاها',hl:'ورش عملية في مهرجان ليوا، ثم هدايا للشركات ورحلات للفرق طوال العام. تديرها أسر من الظفرة وشباب التعاونية.',c1:'احجز ورشة',c2:'صمّم صندوق هدايا',hn:'تُقام الورش خلال مهرجان ليوا، من 11 ديسمبر إلى 2 يناير.',
+s1a:'من ديسمبر إلى يناير',s1b:'ورش المهرجان',s1c:'يحجز الزوار جلسات عملية مع أسر رُعاة الحِرَف في مهرجان ليوا.',s2a:'طوال العام',s2b:'صناديق هدايا للشركات',s2c:'تطلب الشركات صناديق مصنوعة يدوياً لليوم الوطني ورمضان والعيد.',s3a:'من فبراير إلى نوفمبر',s3b:'رحلات الفرق',s3c:'تقضي المدارس والشركات يوماً أو ليلة في الظفرة مع رُعاة الحِرَف لدينا.',
+wh:'ورش في مهرجان ليوا',wl:'مجموعات صغيرة يقودها رُعاة الحِرَف أنفسهم. اختر الورشة، ثم اليوم والوقت، وأرسل الحجز عبر واتساب.',samp1:'رُعاة حِرَف وأسعار ورقم واتساب تجريبية لتجربتنا في هاكاثون تطوير.',
+mh:'تعرّف على رُعاة الحِرَف',ml:'أسر وشباب من مختلف مناطق الظفرة. كل حجز وكل صندوق يعود عليهم مباشرة.',
+gh:'صمّم صندوق هدايا لفريقك',gl:'مصنوع يدوياً في الظفرة ويغلّفه شباب التعاونية. اختر ما في الصندوق، وشاهد السعر يتغيّر، ثم اطلب عرض سعر.',gp:'ابدأ من',gi:'ماذا في الصندوق',gq:'عدد الصناديق',tiers:'الحد الأدنى 5 صناديق. خصم 5% من 50 صندوقاً، و10% من 150، و15% من 300. توصيل مجاني من 100 صندوق.',gx:'لمسات أخيرة',x1:'بطاقة بشعار شركتك',x2:'شريط سدو بألوان شركتك',x3:'اسم كل شخص على صندوقه',gdl:'التوصيل',x4:'توصيل سريع: جاهز في نحو نصف المدة',
+'r-per':'سعر الصندوق','r-tot':'الإجمالي',sph:'أين تذهب الأموال',qf0:'الموضوع','qf0-ph':'مثال: هدايا اليوم الوطني لموظفينا',qf1:'الشركة',qf2:'اسمك',qf3:'الهاتف أو البريد الإلكتروني',qbtn:'اطلب عرض سعر عبر واتساب',samp2:'قطع وأسعار تجريبية. يعتمد عرض السعر النهائي على المخزون ووقت رُعاة الحِرَف.',
+rh:'أحضر فريقك إلى الظفرة',rl:'من فبراير إلى نوفمبر يستضيف رُعاة الحِرَف لدينا الشركات والمدارس والجامعات. من يونيو إلى سبتمبر تُقام الجلسات مساءً وفي أماكن مغلقة.',rf1:'اسم الجهة',rf2:'نوع الجهة',rf3:'عدد المشاركين',rf4:'الشهر المفضّل',rf5:'رقم التواصل',rbtn:'أرسل الاستفسار عبر واتساب',samp3:'باقات وأسعار تجريبية.',
+tmh:'تعرّف على الفريق',tml:'نحن الخمسة الذين صمّموا مجلس وصُنّاع وبنوه لهاكاثون تطوير 2026.','tm-n':'عضو الفريق {n}','tm-r':'الاسم والدور قريباً',
+sv:'استبيان سريع للزوار',svl:'خمسة أسئلة تساعدنا على اختبار الفكرة. تصل إجاباتك إلى فريقنا عبر واتساب.',q1:'هل تحجز ورشة كهذه خارج موسم المهرجان؟',q2:'أي حرفة تهمّك أكثر؟',q3:'كم تدفع مقابل ورشة مدتها ساعتان؟',q4:'هل تشتري شركتك أو مدرستك هدايا مصنوعة يدوياً من الظفرة؟',q5:'من أين تزورنا؟','a-y':'نعم','a-m':'ربما','a-n':'لا','a-x':'لست متأكداً',p1:'أقل من 100 درهم',p2:'من 100 إلى 150 درهماً',p3:'من 150 إلى 200 درهم',p4:'أكثر من 200 درهم',f1:'مدينة أبوظبي',f2:'منطقة الظفرة',f3:'دبي',f4:'الشارقة',f5:'إمارة أخرى',f6:'خارج الإمارات',svbtn:'أرسل الإجابات عبر واتساب',
+ft1:'مشروع من الظفرة في هاكاثون تطوير 2026.',ft2:'واتساب:',
+'d-date':'اليوم','d-time':'الوقت','d-ppl':'عدد الأشخاص','d-name':'اسمك','d-phone':'رقم هاتفك','d-note':'ملاحظة (اختياري)','d-total':'الإجمالي','d-send':'أرسل الحجز عبر واتساب','d-close':'إغلاق','d-help':'إذا لم يفتح واتساب، انسخ هذه الرسالة وأرسلها إلى',copy:'انسخ الرسالة',copied:'تم النسخ',
+withm:'مع {m}، {t}',upto:'حتى {n} أشخاص',pp:'للشخص',book:'احجز',tch:'تعلّم:',sup:'تورّد:',yn:'فريق التعاونية الشبابي',yr0:'شباب من الظفرة',yx:'يفحصون الجودة ويجهّزون كل صندوق، ويحصلون على أجر عن كل طلب.',yr1:'فحص الجودة',yr2:'التغليف',yr3:'حسابات الشركات',
+'pre-nd':'صندوق اليوم الوطني','pre-rm':'صندوق رمضان','pre-cf':'لمحبي القهوة',
+off:'خصم {p}%',nodisc:'لا يوجد لأقل من 50 صندوقاً',free:'مجاني',lead1:'10 أيام',lead2:'3 أسابيع',lead3:'5 أسابيع',leadf1:'5 أيام','l-urg':'رسوم الاستعجال','l-boxes':'عدد الصناديق','l-disc':'خصم الكمية','l-del':'التوصيل','l-ready':'جاهز خلال',abox:'للصندوق',gtot:'الإجمالي',sp1:'رُعاة الحِرَف',sp2:'شباب التعاونية',sp3:'المواد والتوصيل',empty:'اختر قطعة واحدة على الأقل لصندوقك.',name:'الاسم',
+est:'التقدير لـ {n} مشاركاً: {m}',rwarn:'تتسع هذه الباقة لـ {a} إلى {b} مشاركاً.',summer:'من يونيو إلى سبتمبر: الجلسات مسائية وفي أماكن مغلقة.','ty-co':'شركة','ty-sc':'مدرسة','ty-un':'جامعة','ty-gv':'جهة حكومية',
+'wa-b':'مرحباً مجلس وصُنّاع، أودّ حجز ورشة.','wa-q':'مرحباً مجلس وصُنّاع، نودّ الحصول على عرض سعر لصناديق الهدايا.','wa-r':'مرحباً مجلس وصُنّاع، نودّ تنظيم رحلة لفريقنا في الظفرة.','wa-s':'إجابات استبيان الزوار لمجلس وصُنّاع',
+'m-ws':'الورشة','m-day':'اليوم','m-time':'الوقت','m-ppl':'عدد الأشخاص','m-tot':'الإجمالي','m-name':'الاسم','m-phone':'الهاتف','m-note':'ملاحظة','m-co':'الشركة','m-ct':'التواصل','m-sub':'الموضوع','m-fast':'توصيل سريع','m-yes':'نعم','m-bx':'عدد الصناديق','m-in':'في كل صندوق','m-ex':'إضافات','m-est':'التقدير','m-org':'الجهة','m-type':'النوع','m-size':'عدد المشاركين','m-mon':'الشهر','m-pk':'الباقة',none:'لا شيء',noans:'بلا إجابة',
+'err-book':'أضف اسمك ورقم هاتفك لإرسال الحجز.','err-quote':'أضف اسم الشركة ووسيلة تواصل لطلب عرض السعر.','err-ret':'أضف اسم الجهة ورقم تواصل لإرسال الاستفسار.','err-sv':'أجب عن السؤال الأول على الأقل.'};
+const EN={withm:'with {m}, {t}',upto:'Up to {n} people',pp:'per person',book:'Book',tch:'Teaches:',sup:'Supplies:',yn:'Youth co-op team',yr0:'Young people from Al Dhafra',yx:'They check quality, prepare every box, and earn a wage for each order.',yr1:'Quality checks',yr2:'Packing',yr3:'Company accounts',
+'pre-nd':'National Day box','pre-rm':'Ramadan box','pre-cf':'Coffee lovers','qf0-ph':'For example: National Day gifts for our staff','tm-n':'Team member {n}','tm-r':'Name and role coming soon',
+off:'{p}% off',nodisc:'None below 50 boxes',free:'Free',lead1:'10 days',lead2:'3 weeks',lead3:'5 weeks',leadf1:'5 days','l-urg':'Urgent fee','l-boxes':'Boxes','l-disc':'Volume discount','l-del':'Delivery','l-ready':'Ready in',abox:'a box',gtot:'total',sp1:'Cultivators',sp2:'Youth co-op',sp3:'Materials and delivery',empty:'Pick at least one item for your box.',name:'Name',
+est:'Estimate for {n} people: {m}',rwarn:'This package takes {a} to {b} people.',summer:'June to September: sessions run in the evening and indoors.','ty-co':'Company','ty-sc':'School','ty-un':'University','ty-gv':'Government entity',
+'wa-b':"Hello Majlis & Makers, I'd like to book a workshop.",'wa-q':"Hello Majlis & Makers, we'd like a quote for gift boxes.",'wa-r':"Hello Majlis & Makers, we'd like to plan a team retreat in Al Dhafra.",'wa-s':'Visitor survey answers for Majlis & Makers',
+'m-ws':'Workshop','m-day':'Day','m-time':'Time','m-ppl':'People','m-tot':'Total','m-name':'Name','m-phone':'Phone','m-note':'Note','m-co':'Company','m-ct':'Contact','m-sub':'Subject','m-fast':'Fast delivery','m-yes':'Yes','m-bx':'Boxes','m-in':'In each box','m-ex':'Extras','m-est':'Estimate','m-org':'Organisation','m-type':'Type','m-size':'Group size','m-mon':'Month','m-pk':'Package',none:'None',noans:'No answer',copied:'Copied',
+'err-book':'Add your name and phone number to send the booking.','err-quote':'Add your company and a way to reach you to request a quote.','err-ret':'Add your organisation and a contact number to send the enquiry.','err-sv':'Answer at least the first question.'};
+document.querySelectorAll('[data-t]').forEach(e=>{if(!(e.dataset.t in EN))EN[e.dataset.t]=e.textContent});
+
+const M=[
+{n:{en:'Umm Saeed',ar:'أم سعيد'},av:{en:'S',ar:'س'},r:{en:'Sadu weaver',ar:'ناسجة سدو'},t:{en:"Mezaira'a",ar:'مزيرعة'},x:{en:'Has woven since childhood. Teaches Sadu at the festival and weaves coasters, bookmarks and ribbons for company boxes.',ar:'تنسج منذ طفولتها. تعلّم السدو في المهرجان وتنسج القواعد والفواصل والأشرطة لصناديق الشركات.'}},
+{n:{en:'Abu Khalid',ar:'أبو خالد'},av:{en:'K',ar:'خ'},r:{en:'Coffee roaster',ar:'محمّص قهوة'},t:{en:'Madinat Zayed',ar:'مدينة زايد'},x:{en:'Roasts for family gatherings. Runs the coffee workshop and blends coffee with cardamom for gift boxes.',ar:'يحمّص القهوة لمجالس العائلة. يقدّم ورشة القهوة ويخلط البن بالهيل لصناديق الهدايا.'}},
+{n:{en:'Mariam and sisters',ar:'مريم وأخواتها'},av:{en:'M',ar:'م'},r:{en:'Clay studio',ar:'مشغل فخار'},t:{en:'Liwa',ar:'ليوا'},x:{en:'Make incense burners and small pots at home, and run the pottery workshop.',ar:'يصنعن المباخر والأواني الصغيرة في البيت ويقدّمن ورشة الفخار.'}},
+{n:{en:'Umm Hamad',ar:'أم حمد'},av:{en:'H',ar:'ح'},r:{en:'Khoos weaver',ar:'سفّافة خوص'},t:{en:'Ghayathi',ar:'غياثي'},x:{en:'Braids palm-frond trays, and the lining for every gift box.',ar:'تسفّ أطباق الخوص وبطانة كل صندوق هدايا.'}},
+{n:{en:'Shamsa',ar:'شمسة'},av:{en:'Sh',ar:'ش'},r:{en:'Talli artisan',ar:'حرفية تلي'},t:{en:'Al Mirfa',ar:'المرفأ'},x:{en:'Braids talli bracelets and teaches the silver-thread technique.',ar:'تصنع أساور التلي وتعلّم تقنية الخيوط الفضية.'}},
+{n:{en:'Al Dhafra Kitchen',ar:'مطبخ الظفرة'},av:{en:'D',ar:'ظ'},r:{en:'Home kitchen',ar:'مطبخ منزلي'},t:{en:'Ruwais',ar:'الرويس'},x:{en:'A family kitchen making luqaimat kits and date syrup for workshops and boxes.',ar:'مطبخ عائلي يحضّر عُدّة اللقيمات والدبس للورش والصناديق.'}},
+{n:{en:'Hameem date farm',ar:'مزرعة تمور حميم'},av:{en:'F',ar:'ز'},r:{en:'Family farm',ar:'مزرعة عائلية'},t:{en:'Liwa',ar:'ليوا'},x:{en:'Grows Khalas dates and packs them for gift boxes.',ar:'تزرع تمر الخلاص وتعبّئه لصناديق الهدايا.'}}];
+/* photos: give a workshop or gift item img:'images/<file>.jpg' to show that photo (workshop: across the top of the card; gift item: a small square in place of the drawn icon) */
+const W=[
+{id:'sadu',img:'images/web/sadu.jpg',ic:'i-sadu',p:120,max:8,m:0,n:{en:'Sadu weaving',ar:'النسيج بالسدو'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Weave a small Sadu band on a ground loom and take it home.',ar:'انسج شريط سدو صغيراً على النول الأرضي وخذه معك.'}},
+{id:'coffee',img:'images/web/coffee.jpg',ic:'i-coffee',p:70,max:10,m:1,n:{en:'Arabic coffee roasting',ar:'تحميص القهوة العربية'},d:{en:'1 hour',ar:'ساعة واحدة'},x:{en:'Roast beans over the fire, grind them with cardamom and serve from the dallah.',ar:'حمّص البن على النار واطحنه مع الهيل وقدّمه من الدلّة.'}},
+{id:'pottery',img:'images/web/pottery.jpg',ic:'i-pot',p:110,max:8,m:2,n:{en:'Clay pottery',ar:'صناعة الفخار'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Shape and paint a clay incense burner. It is fired in the kiln and ready to collect the following week.',ar:'شكّل مبخرة من الطين ولوّنها، وتُحرق في الفرن لتستلمها في الأسبوع التالي.'}},
+{id:'khoos',img:'images/web/khoos.jpg',ic:'i-palm',p:90,max:10,m:3,n:{en:'Palm-frond weaving (khoos)',ar:'سفّ الخوص'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Braid dried palm fronds into a small tray, the way Liwa homes have for generations.',ar:'اضفر سعف النخيل المجفف لتصنع طبقاً صغيراً كما تفعل بيوت ليوا منذ أجيال.'}},
+{id:'talli',img:'images/web/talli.jpg',ic:'i-talli',p:95,max:8,m:4,n:{en:'Talli braiding',ar:'التلي'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Learn the silver-thread braid used on sleeves and cuffs, and make a bracelet.',ar:'تعلّم جديلة الخيوط الفضية التي تزيّن الأكمام، واصنع سواراً.'}},
+{id:'luqaimat',img:'images/web/luqaimat.jpg',ic:'i-sweets',p:80,max:10,m:5,n:{en:'Luqaimat and date syrup',ar:'اللقيمات والدبس'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Fry luqaimat with a home cook and finish them with Liwa date syrup.',ar:'اقلِ اللقيمات مع طاهية من البيت وزيّنها بدبس تمر ليوا.'}}];
+const C=[
+{id:'c1',ic:'i-sadu',p:50,m:0,n:{en:'Sadu coaster set of 4',ar:'طقم قواعد سدو (4 قطع)'}},
+{id:'c2',ic:'i-coffee',p:38,m:1,n:{en:'Arabic coffee with cardamom, 250 g',ar:'قهوة عربية بالهيل، 250 غ'}},
+{id:'c3',ic:'i-dates',p:34,m:6,n:{en:'Khalas dates, 500 g',ar:'تمر خلاص، 500 غ'}},
+{id:'c4',ic:'i-tray',p:56,m:3,n:{en:'Khoos serving tray',ar:'طبق تقديم من الخوص'}},
+{id:'c5',ic:'i-burner',p:48,m:2,n:{en:'Clay incense burner',ar:'مبخرة من الفخار'}},
+{id:'c6',ic:'i-talli',p:30,m:4,n:{en:'Talli bracelet',ar:'سوار تلي'}},
+{id:'c7',ic:'i-sweets',p:32,m:5,n:{en:'Luqaimat kit with date syrup',ar:'عُدّة لقيمات مع دبس'}},
+{id:'c8',ic:'i-bookmark',p:20,m:0,n:{en:'Sadu bookmark',ar:'فاصل كتب من السدو'}}];
+const R=[
+{id:'r1',img:'images/web/majlis.jpg', pos:'50% 88%',p:145,a:10,b:40,n:{en:'Majlis half day',ar:'نصف يوم في المجلس'},h:{en:'3.5 hours',ar:'ثلاث ساعات ونصف'},inc:{en:['Arabic coffee welcome','One workshop of your choice','Luqaimat and dates'],ar:['استقبال بالقهوة العربية','ورشة واحدة من اختياركم','لقيمات وتمر']}},
+{id:'r2',img:'images/web/liwa.jpg',p:270,a:10,b:60,n:{en:'Liwa heritage day',ar:'يوم تراث ليوا'},h:{en:'Full day',ar:'يوم كامل'},inc:{en:['Two workshops','Sunset coffee on the dunes'],ar:['ورشتان','قهوة الغروب على الكثبان']}},
+{id:'r3',img:'images/web/camp.jpg', pos:'50% 60%',p:495,a:10,b:30,n:{en:'Desert camp overnight',ar:'ليلة في المخيم الصحراوي'},h:{en:'One night',ar:'ليلة واحدة'},inc:{en:['A night at a family-run desert camp','Dinner and stargazing','Evening bonfire','Morning workshop before you leave'],ar:['مبيت في مخيم صحراوي تديره أسرة','عشاء ومراقبة النجوم','سهرة حول نار المخيم','ورشة صباحية قبل المغادرة']}}];
+const TYPES=['co','sc','un','gv'];
+const PRE={nd:{items:['c1','c2','c3','c6'],qty:150,logo:true,ribbon:true,name:false},rm:{items:['c2','c3','c5','c7'],qty:80,logo:true,ribbon:false,name:false},cf:{items:['c2','c3','c4','c8'],qty:40,logo:false,ribbon:false,name:true}};
+/* team: fill in n (name) and r (role) in English and Arabic; empty ones show as placeholders */
+/* team, shown in alphabetical order for the current language */
+const TEAM=[['Afridha Fathima','أفريدا فاطمة'],['Asmaa Fatima Mirza','أسماء فاطمة ميرزا'],['Bushra Afzal Hussain','بشرى أفضل حسين'],['Roqaiya Tabassum Abdul Rahman','رقية تبسم عبد الرحمن'],['Zohra Khazi','زهرة خازي']].map(([en,ar])=>({n:{en,ar},r:{en:'',ar:''}}));
+
+let L='en';
+try{const s=localStorage.getItem('mm-lang');if(s==='ar'||s==='en')L=s}catch(e){}
+const tr=k=>(L==='ar'?AR[k]:EN[k])??EN[k]??k;
+AR['th-d']='التبديل إلى الوضع الداكن';AR['th-l']='التبديل إلى الوضع الفاتح';EN['th-d']='Switch to dark mode';EN['th-l']='Switch to light mode';
+AR['tent-o']='افتح باب الخيمة';AR['tent-c']='أغلق باب الخيمة';EN['tent-o']='Open the tent door';EN['tent-c']='Close the tent door';
+const root=document.documentElement,mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+let TH=null;try{const t=localStorage.getItem('mm-theme');if(t==='dark'||t==='light')TH=t}catch(e){}
+const MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="#FBF5EC"/></svg>',SUN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="#F2B54A"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="#F2B54A" stroke-width="2" stroke-linecap="round"/></svg>';
+const isDark=()=>TH?TH==='dark':root.dataset.theme?root.dataset.theme==='dark':!!(mq&&mq.matches);
+let lastD=null;
+function doorSync(){const t=$('tent');t.setAttribute('aria-label',tr(isDark()===t.classList.contains('alt')?'tent-c':'tent-o'))}
+function applyTheme(){if(TH&&root.dataset.theme!==TH)root.dataset.theme=TH;if(TH&&root.style.colorScheme!==TH)root.style.colorScheme=TH;const d=isDark(),b=document.getElementById('theme');b.innerHTML=d?SUN:MOON;const lb=tr(d?'th-l':'th-d');b.setAttribute('aria-label',lb);b.title=lb;if(lastD!==null&&d!==lastD)$('tent').classList.remove('alt');lastD=d;doorSync()}
+const themeObs=new MutationObserver(()=>applyTheme());themeObs.observe(root,{attributes:true,attributeFilter:['data-theme','style']});
+if(mq&&mq.addEventListener)mq.addEventListener('change',()=>applyTheme());
+document.getElementById('theme').addEventListener('click',()=>{TH=isDark()?'light':'dark';try{localStorage.setItem('mm-theme',TH)}catch(e){}applyTheme()});
+const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]??'');
+const nf=new Intl.NumberFormat('en-US');
+const money=n=>L==='ar'?nf.format(Math.round(n))+' درهم':'AED '+nf.format(Math.round(n));
+const loc=o=>o[L];
+const sep=()=>L==='ar'?'، ':', ';
+const waLink=msg=>'https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+const DAYS=Array.from({length:23},(_,i)=>new Date(Date.UTC(2026,11,11+i)));
+const dfmt=()=>new Intl.DateTimeFormat(L==='ar'?'ar-AE-u-nu-latn':'en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const isWk=d=>{const g=d.getUTCDay();return g===6||g===0};
+const tfmt=h=>{const hh=h>12?h-12:h;return hh+':00 '+(L==='ar'?(h<12?'ص':'م'):(h<12?'am':'pm'))};
+
+function applyStatic(){
+document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=tr(e.dataset.t)});
+document.querySelectorAll('[data-ph]').forEach(e=>{e.placeholder=tr(e.dataset.ph)});
+document.querySelectorAll('em[data-p]').forEach(e=>{e.textContent='+'+money(+e.dataset.p)+(e.hasAttribute('data-box')?' '+tr('abox'):'')});
+document.querySelectorAll('.wanum').forEach(e=>{e.textContent=WA_TXT;e.setAttribute('dir','ltr')});
+$('lang').textContent=L==='ar'?'English':'عربي';$('lang').lang=L==='ar'?'en':'ar';
+document.title=tr('brand');}
+
+function renderW(){
+$('wgrid').innerHTML=W.map(w=>{const m=M[w.m];return `<article class="wcard">${w.img?`<img class="wpic" src="${w.img}" alt="${loc(w.n)}" loading="lazy">`:''}<div class="wtop"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#${w.ic}"/></svg><div><h3>${loc(w.n)}</h3><p class="by">${fill(tr('withm'),{m:loc(m.n),t:loc(m.t)})}</p></div></div><p>${loc(w.x)}</p><div class="wmeta"><span class="tag">${loc(w.d)}</span><span class="tag">${fill(tr('upto'),{n:w.max})}</span></div><div class="wfoot"><p class="price"><b>${money(w.p)}</b> <span>${tr('pp')}</span></p><button class="btn" type="button" data-book="${w.id}">${tr('book')}</button></div></article>`}).join('');}
+
+function renderM(){
+$('mgrid').innerHTML=M.map((m,i)=>{const ws=W.filter(w=>w.m===i).map(w=>loc(w.n)),su=C.filter(c=>c.m===i).map(c=>loc(c.n));
+return `<article class="mcard"><div class="mtop"><div class="av" aria-hidden="true">${loc(m.av)}</div><div><h3>${loc(m.n)}</h3><p class="by">${loc(m.r)}${sep()}${loc(m.t)}</p></div></div><p>${loc(m.x)}</p>${ws.length?`<p class="sup"><b>${tr('tch')}</b> ${ws.join(sep())}</p>`:''}${su.length?`<p class="sup"><b>${tr('sup')}</b> ${su.join(sep())}</p>`:''}</article>`}).join('')+
+`<article class="mcard youth"><div class="mtop"><div class="av" aria-hidden="true">${L==='ar'?'ت':'Y'}</div><div><h3>${tr('yn')}</h3><p class="by">${tr('yr0')}</p></div></div><p>${tr('yx')}</p><div class="roles"><span class="tag">${tr('yr1')}</span><span class="tag">${tr('yr2')}</span><span class="tag">${tr('yr3')}</span></div></article>`;}
+
+/* booking */
+const bk={w:W[0],day:1,slot:16,n:2};
+const dlg=$('dlg');
+function bkDates(){const f=dfmt();$('bk-date').innerHTML=DAYS.map((d,i)=>`<option value="${i}"${i===bk.day?' selected':''}>${f.format(d)}</option>`).join('')}
+function bkTimes(){const sl=[10,16,18,20].filter(h=>h>12||isWk(DAYS[bk.day]));if(!sl.includes(bk.slot))bk.slot=sl[0];
+$('bk-times').innerHTML=sl.map(h=>`<label class="chip"><input type="radio" name="bk-t" value="${h}"${h===bk.slot?' checked':''}><span>${tfmt(h)}</span></label>`).join('')}
+function bkMsg(){const m=M[bk.w.m],v=id=>$(id).value.trim();const a=[tr('wa-b'),`${tr('m-ws')}: ${loc(bk.w.n)} (${loc(m.n)})`,`${tr('m-day')}: ${dfmt().format(DAYS[bk.day])}`,`${tr('m-time')}: ${tfmt(bk.slot)}`,`${tr('m-ppl')}: ${bk.n}`,`${tr('m-tot')}: ${money(bk.w.p*bk.n)}`,`${tr('m-name')}: ${v('bk-name')}`,`${tr('m-phone')}: ${v('bk-phone')}`];if(v('bk-note'))a.push(`${tr('m-note')}: ${v('bk-note')}`);return a.join('\n')}
+function bkUpd(){const m=M[bk.w.m];$('dlg-h').textContent=loc(bk.w.n);$('dlg-by').textContent=fill(tr('withm'),{m:loc(m.n),t:loc(m.t)})+sep()+money(bk.w.p)+' '+tr('pp');
+$('bk-n').textContent=bk.n;$('bk-total').textContent=money(bk.w.p*bk.n);const msg=bkMsg();$('bk-msg').value=msg;$('bk-send').href=waLink(msg)}
+function openBook(id){bk.w=W.find(w=>w.id===id)||W[0];bk.n=Math.min(bk.n,bk.w.max);$('bk-err').textContent='';$('bk-box').hidden=true;bkDates();bkTimes();bkUpd();
+if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+function closeBook(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
+$('wgrid').addEventListener('click',e=>{const b=e.target.closest('[data-book]');if(b)openBook(b.dataset.book)});
+$('dlg-x').addEventListener('click',closeBook);
+$('bkf').addEventListener('submit',e=>e.preventDefault());
+$('bk-date').addEventListener('change',e=>{bk.day=+e.target.value;bkTimes();bkUpd()});
+$('bk-times').addEventListener('change',e=>{bk.slot=+e.target.value;bkUpd()});
+$('bk-minus').addEventListener('click',()=>{bk.n=Math.max(1,bk.n-1);bkUpd()});
+$('bk-plus').addEventListener('click',()=>{bk.n=Math.min(bk.w.max,bk.n+1);bkUpd()});
+['bk-name','bk-phone','bk-note'].forEach(id=>$(id).addEventListener('input',bkUpd));
+$('bk-send').addEventListener('click',e=>{bkUpd();if(!$('bk-name').value.trim()||!$('bk-phone').value.trim()){e.preventDefault();$('bk-err').textContent=tr('err-book');return}$('bk-err').textContent='';$('bk-box').hidden=false});
+
+/* gift box */
+const G={items:new Set(),qty:150,logo:false,ribbon:false,name:false,fast:false,pre:'nd'};
+function renderG(){
+$('g-pre').innerHTML=Object.keys(PRE).map(k=>`<button type="button" class="pchip${G.pre===k?' on':''}" data-pre="${k}">${tr('pre-'+k)}</button>`).join('');
+$('g-items').innerHTML=C.map(c=>`<label class="item"><input type="checkbox" value="${c.id}"${G.items.has(c.id)?' checked':''}>${c.img?`<img class="pic" src="${c.img}" alt="" loading="lazy">`:`<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#${c.ic}"/></svg>`}<span>${loc(c.n)}<small>${loc(M[c.m].n)}</small></span><b>${money(c.p)}</b></label>`).join('');}
+function setPre(k){const p=PRE[k];Object.assign(G,{items:new Set(p.items),qty:p.qty,logo:p.logo,ribbon:p.ribbon,name:p.name,pre:k});syncG()}
+function syncG(){document.querySelectorAll('#g-items input').forEach(i=>{i.checked=G.items.has(i.value)});$('g-qty').value=G.qty;$('g-qr').value=Math.min(G.qty,600);$('g-logo').checked=G.logo;$('g-ribbon').checked=G.ribbon;$('g-name').checked=G.name;$('g-fast').checked=G.fast;
+document.querySelectorAll('#g-pre .pchip').forEach(b=>b.classList.toggle('on',b.dataset.pre===G.pre));calcG()}
+function drawBox(its){
+const n=its.length,two=n>4;let s='<ellipse cx="180" cy="216" rx="150" ry="9" fill="rgba(40,25,15,.14)"/>'+(two?'<polygon points="58,22 300,2 304,24 62,44" class="fd3"/>':'<polygon points="66,46 296,26 302,50 72,70" class="fd3"/>')+'<polygon points="50,88 310,88 300,112 60,112" class="fd3"/>';
+/* more than 4 items: two tiers like a hamper, back row raised and staggered so every item shows */
+const row=(list,cx,y,sz,gap)=>list.forEach((c,i)=>{s+=`<use href="#${c.ic}" x="${cx-(list.length*gap-(gap-sz))/2+i*gap}" y="${y}" width="${sz}" height="${sz}"/>`});
+if(two){const b=Math.ceil(n/2),o=n%2?0:15;row(its.slice(0,b),180-o,18,54,60);row(its.slice(b),180+o,62,54,60)}else row(its,180,70,56,62);
+s+='<rect x="40" y="120" width="280" height="90" rx="6" fill="url(#weave)"/><rect x="36" y="112" width="288" height="12" rx="4" class="fd3"/>';
+if(G.ribbon)s+='<rect x="40" y="152" width="280" height="26" fill="url(#sadu)"/>';
+if(G.logo)s+='<rect x="244" y="128" width="62" height="40" rx="5" class="fw" style="stroke:var(--line)"/><circle cx="275" cy="148" r="16" fill="#FBF5EC" stroke-width="1.2" class="sbr"/><use href="#i-coffee" x="260.5" y="135" width="26.7" height="26.7"/>';
+if(G.name)s+=`<rect x="56" y="186" width="74" height="18" rx="9" class="fw"/><text x="93" y="199" text-anchor="middle" font-size="11" style="fill:#5B3A29">${tr('name')}</text>`;
+$('boxart').innerHTML=s}
+function calcG(){
+const its=C.filter(c=>G.items.has(c.id)),q=Math.max(5,Math.min(2000,Math.round(G.qty)||5));
+const ip=its.reduce((s,c)=>s+c.p,0),ex=(G.logo?3:0)+(G.ribbon?5:0)+(G.name?4:0),per=ip+25+ex;
+/* fast delivery: AED 10 a box urgent fee (6 to cultivators, 4 to the youth co-op for the extra hours), not discounted */
+const u=G.fast?10:0,urg=u*q;
+const d=q>=300?.15:q>=150?.1:q>=50?.05:0,sub=per*q,disc=sub*d,del=q>=100?0:20,tot=sub-disc+urg+del,f=1-d,pb=per*f+u;
+const mk=(ip*.8+(G.ribbon?3:0))*q*f+(G.fast?6*q:0),co=(ip*.2+10+(G.logo?2:0)+(G.name?4:0))*q*f+(G.fast?4*q:0),mt=(15+(G.logo?1:0)+(G.ribbon?2:0))*q*f+del;
+const empty=!its.length;
+$('g-empty').textContent=empty?tr('empty'):'';
+$('g-per').textContent=empty?'–':money(pb);$('g-tot').textContent=empty?'–':money(tot);
+const lead=G.fast?(q>=300?tr('lead2'):q>=100?tr('lead1'):tr('leadf1')):(q>=300?tr('lead3'):q>=100?tr('lead2'):tr('lead1'));
+const rows=[[tr('l-boxes'),nf.format(q)],[tr('l-disc'),d?fill(tr('off'),{p:Math.round(d*100)})+' (−'+money(disc)+')':tr('nodisc')],...(G.fast?[[tr('l-urg'),money(urg)]]:[]),[tr('l-del'),del?money(del):tr('free')],[tr('l-ready'),lead]];
+$('g-lines').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+const parts=[[mk,'var(--rose)',tr('sp1')],[co,'var(--car)',tr('sp2')],[mt,'var(--saf)',tr('sp3')]];
+$('g-bar').innerHTML=empty?'':parts.map(p=>`<i style="width:${(p[0]/tot*100).toFixed(2)}%;background:${p[1]}"></i>`).join('');
+$('g-leg').innerHTML=empty?'':parts.map(p=>`<span><i class="swt" style="background:${p[1]}"></i>${p[2]}</span><span>${money(p[0])}</span><span>${Math.round(p[0]/tot*100)}%</span>`).join('');
+$('gbar').innerHTML=empty?`<span>${tr('empty')}</span>`:`<span>${money(pb)} ${tr('abox')}</span><span>${money(tot)} ${tr('gtot')}</span>`;
+drawBox(its);
+const v=id=>$(id).value.trim();
+const exl=[G.logo&&tr('x1'),G.ribbon&&tr('x2'),G.name&&tr('x3')].filter(Boolean);
+const msg=[tr('wa-q'),...(v('q-sub')?[`${tr('m-sub')}: ${v('q-sub')}`]:[]),`${tr('m-co')}: ${v('q-co')}`,`${tr('m-ct')}: ${[v('q-name'),v('q-ct')].filter(Boolean).join(sep())}`,`${tr('m-bx')}: ${nf.format(q)}`,`${tr('m-in')}: ${its.map(c=>loc(c.n)).join(L==='ar'?'؛ ':'; ')}`,`${tr('m-ex')}: ${exl.length?exl.join(L==='ar'?'؛ ':'; '):tr('none')}`,...(G.fast?[`${tr('m-fast')}: ${tr('m-yes')} (${lead})`]:[]),`${tr('m-est')}: ${money(pb)} ${tr('abox')}${sep()}${money(tot)} ${tr('gtot')}`].join('\n');
+$('q-msg').value=msg;$('q-send').href=waLink(msg);$('q-send').classList.toggle('off',empty)}
+$('g-pre').addEventListener('click',e=>{const b=e.target.closest('[data-pre]');if(b)setPre(b.dataset.pre)});
+$('g-items').addEventListener('change',e=>{const i=e.target;if(i.checked)G.items.add(i.value);else G.items.delete(i.value);G.pre='';syncG()});
+$('g-qty').addEventListener('input',e=>{G.qty=parseInt(e.target.value,10)||0;$('g-qr').value=Math.min(Math.max(G.qty,5),600);calcG()});
+$('g-qty').addEventListener('change',e=>{G.qty=Math.max(5,Math.min(2000,G.qty||5));e.target.value=G.qty;calcG()});
+$('g-qr').addEventListener('input',e=>{G.qty=+e.target.value;$('g-qty').value=G.qty;calcG()});
+['logo','ribbon','name','fast'].forEach(k=>$('g-'+k).addEventListener('change',e=>{G[k]=e.target.checked;calcG()}));
+['q-sub','q-co','q-name','q-ct'].forEach(id=>$(id).addEventListener('input',calcG));
+$('q-send').addEventListener('click',e=>{calcG();if(!G.items.size){e.preventDefault();$('q-err').textContent=tr('empty');return}if(!$('q-co').value.trim()||!($('q-name').value.trim()||$('q-ct').value.trim())){e.preventDefault();$('q-err').textContent=tr('err-quote');return}$('q-err').textContent='';$('q-box').hidden=false});
+
+/* retreats */
+const RS={pk:'r2'};
+function renderR(){
+$('r-pk').innerHTML=R.map(r=>`<label class="pkc"><input type="radio" name="pk" value="${r.id}"${r.id===RS.pk?' checked':''}>${r.img?`<img class="rpic" src="${r.img}" alt="${loc(r.n)}" loading="lazy"${r.pos?` style="object-position:${r.pos}"`:''}>`:''}<svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-tent"/></svg><span class="pkn"><b>${loc(r.n)}</b><small>${loc(r.h)}</small></span><span class="pkp"><b>${money(r.p)}</b><small>${tr('pp')}</small></span><ul>${loc(r.inc).map(x=>`<li>${x}</li>`).join('')}</ul></label>`).join('');
+const ty=$('r-type').value||'co',mo=$('r-mon').value||'2';
+$('r-type').innerHTML=TYPES.map(t=>`<option value="${t}"${t===ty?' selected':''}>${tr('ty-'+t)}</option>`).join('');
+const mf=new Intl.DateTimeFormat(L==='ar'?'ar-AE':'en-GB',{month:'long',timeZone:'UTC'});
+$('r-mon').innerHTML=[1,2,3,4,5,6,7,8,9,10].map(m=>`<option value="${m}"${String(m)===mo?' selected':''}>${mf.format(new Date(Date.UTC(2027,m,1)))}</option>`).join('');}
+function calcR(){
+const r=R.find(x=>x.id===RS.pk),n=Math.max(0,parseInt($('r-size').value,10)||0),m=+$('r-mon').value;
+$('r-est').innerHTML=fill(tr('est'),{n,m:'<span style="white-space:nowrap">'+money(r.p*n)+'</span>'});
+const notes=[];if(n&&(n<r.a||n>r.b))notes.push(fill(tr('rwarn'),{a:r.a,b:r.b}));if(m>=5&&m<=8)notes.push(tr('summer'));$('r-note').textContent=notes.join(' ');
+const v=id=>$(id).value.trim(),mf=new Intl.DateTimeFormat(L==='ar'?'ar-AE':'en-GB',{month:'long',timeZone:'UTC'});
+const msg=[tr('wa-r'),`${tr('m-org')}: ${v('r-org')}`,`${tr('m-type')}: ${tr('ty-'+$('r-type').value)}`,`${tr('m-pk')}: ${loc(r.n)}`,`${tr('m-size')}: ${n}`,`${tr('m-mon')}: ${mf.format(new Date(Date.UTC(2027,m,1)))}`,`${tr('m-est')}: ${money(r.p*n)}`,`${tr('m-phone')}: ${v('r-ct')}`].join('\n');
+$('r-msg').value=msg;$('r-send').href=waLink(msg)}
+$('r-pk').addEventListener('change',e=>{RS.pk=e.target.value;calcR()});
+$('r-form').addEventListener('input',calcR);$('r-form').addEventListener('change',calcR);$('r-form').addEventListener('submit',e=>e.preventDefault());
+$('r-send').addEventListener('click',e=>{calcR();if(!$('r-org').value.trim()||!$('r-ct').value.trim()){e.preventDefault();$('r-err').textContent=tr('err-ret');return}$('r-err').textContent='';$('r-box').hidden=false});
+
+/* team */
+function renderT(){
+$('tgrid').innerHTML=[...TEAM].sort((a,b)=>loc(a.n).localeCompare(loc(b.n),L)).map((t,i)=>{const n=loc(t.n),r=loc(t.r);return `<article class="tcard"><div class="av" aria-hidden="true">${n?[...n][0]:i+1}</div><h3>${n||fill(tr('tm-n'),{n:i+1})}</h3>${r||!n?`<p class="by">${r||tr('tm-r')}</p>`:''}</article>`}).join('')}
+
+/* survey */
+function renderS(){const cur=$('sq2').value||'sadu';$('sq2').innerHTML=W.map(w=>`<option value="${w.id}"${w.id===cur?' selected':''}>${loc(w.n)}</option>`).join('')}
+function sMsg(){const ans=n=>{const i=document.querySelector(`input[name="${n}"]:checked`);return i?i.nextElementSibling.textContent:tr('noans')};const sel=id=>$(id).options[$(id).selectedIndex].textContent;
+return [tr('wa-s'),`${tr('q1')} ${ans('sq1')}`,`${tr('q2')} ${sel('sq2')}`,`${tr('q3')} ${ans('sq3')}`,`${tr('q4')} ${ans('sq4')}`,`${tr('q5')} ${sel('sq5')}`].join('\n')}
+function updS(){const m=sMsg();$('s-msg').value=m;$('s-send').href=waLink(m)}
+$('sform').addEventListener('change',updS);$('sform').addEventListener('submit',e=>e.preventDefault());
+$('s-send').addEventListener('click',e=>{updS();if(!document.querySelector('input[name="sq1"]:checked')){e.preventDefault();$('s-err').textContent=tr('err-sv');return}$('s-err').textContent='';$('s-box').hidden=false});
+
+/* copy */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const ta=$(b.dataset.copy);const done=()=>{b.textContent=tr('copied');setTimeout(()=>{b.textContent=tr('copy')},1800)};
+try{navigator.clipboard.writeText(ta.value).then(done,()=>{ta.focus();ta.select()})}catch(err){ta.focus();ta.select()}});
+
+/* scene */
+const f2=n=>+n.toFixed(2);
+const starH=(x,y,r,d)=>{const s=f2(r*2.2),q=f2(r*6);return `<g class="st" transform="translate(${x} ${y})"><circle class="hit" r="12"/><use class="stb" href="#star" x="${-s}" y="${-s}" width="${f2(2*s)}" height="${f2(2*s)}" style="animation-delay:-${d}s"/><use class="ry" href="#rays" x="${-q}" y="${-q}" width="${f2(2*q)}" height="${f2(2*q)}"/></g>`};
+const S1=[[120,60,3.2,0],[260,120,2.6,.47],[420,40,3.2,.94],[560,150,2.4,1.41],[700,70,3.5,1.88],[820,210,2.4,2.35],[1130,90,3.2,2.82],[1080,300,2.2,3.29],[640,260,2.2,.16],[360,230,2.6,.63],[940,40,2.9,1.1],[180,300,2.1,1.57]];
+$('stars1').innerHTML=S1.map(s=>starH(...s)).join('');
+{let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;let h='';for(let i=0;i<34;i++){const x=Math.round(rnd()*1200),y=Math.round(10+rnd()*400),r=+(1.1+rnd()*2.2).toFixed(1),d=(rnd()*3.6).toFixed(2);h+=starH(x,y,r,d)}$('stars2').innerHTML=h}
+const tent=$('tent'),tgl=()=>{tent.classList.toggle('alt');doorSync()};
+tent.addEventListener('click',tgl);tent.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tgl()}});
+const hero=document.querySelector('.hero'),scn=document.querySelector('.scene');let shot=false,sraf=0;
+function fitScene(){const W=scn.clientWidth,H=scn.clientHeight;if(!W||!H)return;scn.setAttribute('preserveAspectRatio',W<600||W/H>1.875?'xMidYMax slice':'xMidYMax meet');scn.setAttribute('viewBox',W<600?'-110 0 1200 640':'0 0 1200 640')}
+const sceneObs=new ResizeObserver(fitScene);sceneObs.observe(scn);fitScene();
+/* keep the dallah, its steam and the smoke below the hero text: in short windows the hero grows (--need) so the camp moves down.
+   The camp is anchored to the hero's bottom and its scale depends only on the width, so the art moves down 1:1 with the extra height. */
+const heroT=document.querySelector('.hero-t'),pot=scn.querySelector('use[href="#i-coffee"]');
+function clearArt(){if(innerWidth<=900||!pot){hero.style.removeProperty('--need');return}
+const p=pot.getBoundingClientRect(),m=pot.parentNode.getScreenCTM(),l=p.left-30*m.d,r=p.right+30*m.d;
+/* highest point of the steam (rises 14 units) and smoke (rises 16), from their still shapes; getBBox ignores the animation */
+let top=p.top;scn.querySelectorAll('.steam,.smoke path').forEach(e=>{top=Math.min(top,m.d*(e.getBBox().y-(e.matches('.steam')?14:16)-2)+m.f)});
+const rs=[];['.hero h1','.hero-t p'].forEach(s=>document.querySelectorAll(s).forEach(e=>{const g=document.createRange();g.selectNodeContents(e);rs.push(...g.getClientRects())}));
+heroT.querySelectorAll('a,button').forEach(e=>rs.push(e.getBoundingClientRect()));
+let d=-1e9;for(const b of rs)if(b.width&&b.right>l&&b.left<r)d=Math.max(d,b.bottom+14-top);
+const cur=parseFloat(hero.style.getPropertyValue('--need'))||0;
+if(d<=0&&!cur)return;const need=Math.round(hero.offsetHeight+d);
+if(d>0||need<cur){if(Math.abs(need-cur)>1)hero.style.setProperty('--need',need+'px')}}
+const artObs=new ResizeObserver(clearArt);artObs.observe(scn);artObs.observe(heroT);if(document.fonts)document.fonts.ready.then(clearArt);
+function onScr(){sraf=0;const p=Math.min(1,Math.max(0,window.scrollY/(hero.offsetHeight*.7)));hero.style.setProperty('--sp',p.toFixed(3));$('stars2').style.visibility=p<.05?'hidden':'';if(p>.3&&!shot){shot=true;hero.classList.remove('shooting');void hero.getBoundingClientRect();hero.classList.add('shooting')}if(p<.05)shot=false}
+window.addEventListener('scroll',()=>{if(!sraf)sraf=requestAnimationFrame(onScr)},{passive:true});onScr();
+
+function renderAll(){applyStatic();applyTheme();renderW();renderM();renderG();syncG();renderR();calcR();renderS();updS();renderT();if(dlg.open){bkDates();bkTimes();bkUpd()}}
+$('lang').addEventListener('click',()=>{L=L==='en'?'ar':'en';try{localStorage.setItem('mm-lang',L)}catch(e){}renderAll()});
+setPre('nd');renderAll();
+}
+</script>
+</body>
+</html>
