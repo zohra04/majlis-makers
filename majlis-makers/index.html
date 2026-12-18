@@ -45,7 +45,7 @@ label{font-weight:500;font-size:15px;display:grid;gap:6px}
 /* pages: each nav tab shows one page; the brand link shows the home page */
 [data-page][hidden]{display:none!important}
 /* short pages still fill the window, so the footer sits at the bottom */
-main{flex:1 0 auto;display:flex;flex-direction:column}main>[data-page],#home .seasons{flex:1 0 auto}#home{display:flex;flex-direction:column}
+main{flex:1 0 auto;display:flex;flex-direction:column}main>[data-page],#home .about{flex:1 0 auto}#home{display:flex;flex-direction:column}
 .sandy{background:linear-gradient(180deg,var(--sand),var(--sand2))}
 /* faint Sadu texture over every section: a woven diamond and zigzag tile, coloured by --tex so it follows the theme */
 .band{position:relative;isolation:isolate}
@@ -74,15 +74,17 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 <symbol id="i-pot" viewBox="0 0 48 48"><path d="M18 6h12v4c6 3 10 9 10 16 0 9-7 16-16 16S8 35 8 26c0-7 4-13 10-16z" class="fr"/><path d="M16 6h16" class="sb" stroke-width="3"/><path d="M11 23h26" class="sb" stroke-width="2" stroke-dasharray="3 3"/><path d="M12 30l4-3 4 3 4-3 4 3 4-3 4 3 4-3" fill="none" class="sw" stroke-width="2"/></symbol>
 <symbol id="i-palm" viewBox="0 0 48 48"><path d="M10 42C18 30 26 18 40 6" fill="none" class="sb" stroke-width="2.5"/><path d="M15 34l-9-3M19 28l-10-5M23 23l-9-8M28 17l-6-9M33 12l-2-8M17 33l6 7M21 27l9 5M26 21l10 2M31 15l9-1" class="sg" stroke-width="3" stroke-linecap="round"/></symbol>
 <symbol id="i-tent" viewBox="0 0 48 48"><path d="M3 38l7-15 14-3 14 3 7 15z" class="fb"/><path d="M15 38l2-10h14l2 10z" class="fs"/><path d="M9 25h30v3H9z" class="fr"/><path d="M24 28v10" class="sb" stroke-width="2"/></symbol>
+<symbol id="i-dune" viewBox="0 0 48 48"><circle cx="34" cy="13" r="6" class="fs"/><path d="M3 39C11 26 19 20 26 21.5C32 23 38 30 45 39Z" class="fr"/><path d="M26 21.5C24.5 28 20.5 34 14 39" fill="none" class="sb" stroke-width="1.8" stroke-linecap="round"/><path d="M3 41.5h42" class="sb" stroke-width="2.4" stroke-linecap="round"/></symbol>
 <symbol id="i-box" viewBox="0 0 48 48"><path d="M8 20h32v22H8z" class="fs"/><path d="M6 14h36v7H6z" class="fr"/><path d="M21 14h6v28h-6z" class="fb"/><path d="M24 14c-3-6-10-8-11-4s7 4 11 4c4 0 12 0 11-4s-8-2-11 4z" fill="none" class="sb" stroke-width="2"/></symbol>
 <!-- cultivator portraits, faceless on purpose: an Emirati man in ghutra and agal (av-m), an Emirati woman in a shayla (av-f), and both together for the youth co-op (av-y) -->
 <symbol id="av-m" viewBox="0 0 48 48"><path d="M3 50c1-9.5 8.5-14.5 21-14.5S44 40.5 45 50z" fill="#FBF5EC"/><path d="M24 38v6.5" stroke="#CDB8A2" stroke-width="1.3" stroke-linecap="round"/><circle cx="24" cy="45" r="1.3" fill="#CDB8A2"/><path d="M24 4.5c-8.6 0-13.6 6-13.8 14.5L9 39.6c3.2 1.6 6.3 2.3 9.2 2.2l.8-12.8h10l.8 12.8c2.9.1 6-.6 9.2-2.2l-1.2-20.6C37.6 10.5 32.6 4.5 24 4.5z" fill="#FBF5EC" stroke="#CDB8A2" stroke-width=".8"/><path d="M20.6 28h6.8v7.5h-6.8z" fill="#C98F68"/><ellipse cx="24" cy="23" rx="6.4" ry="7.6" fill="#E3B08A"/><path d="M16.2 20c1.5-3.4 4.6-4.9 7.8-4.9s6.3 1.5 7.8 4.9c.6-5.4-2.8-8.4-7.8-8.4s-8.4 3-7.8 8.4z" fill="#FBF5EC"/><path d="M13.4 9.4Q24 13.2 34.6 9.4M13.6 11.9Q24 15.6 34.4 11.9" fill="none" stroke="#1F140E" stroke-width="2" stroke-linecap="round"/></symbol>
 <symbol id="av-f" viewBox="0 0 48 48"><path d="M3 50c1-9.5 8.5-14.5 21-14.5S44 40.5 45 50z" fill="#2A1C15"/><path d="M24 6.2c-8.7 0-13.6 6.4-13.6 14.8 0 7 2.7 11.4 5.8 13.8L14 42h20l-2.2-7.2c3.1-2.4 5.8-6.8 5.8-13.8C37.6 12.6 32.7 6.2 24 6.2z" fill="#2A1C15"/><ellipse cx="24" cy="23" rx="6.2" ry="7.7" fill="#E3B08A"/><path d="M17.6 20.4c.9-4.1 3.4-6.2 6.4-6.2s5.5 2.1 6.4 6.2c-1.4-3.1-3.6-4.8-6.4-4.8s-5 1.7-6.4 4.8z" fill="#D99A2B"/><path d="M30.4 31.2c-3 4-8 6.6-13.4 7.6" fill="none" stroke="#4A3226" stroke-width="1.1" stroke-linecap="round"/></symbol>
 <symbol id="av-y" viewBox="0 0 48 48"><use href="#av-f" x="-8.5" y="7" width="40" height="40"/><use href="#av-m" x="16.5" y="7" width="40" height="40"/></symbol>
+<symbol id="bird" viewBox="-12 -6 24 12"><path d="M-11-1.5Q-6-6 0 .5Q6-6 11-1.5Q6-3.5 0 3Q-6-3.5-11-1.5Z"/></symbol>
 <symbol id="star" viewBox="-10 -10 20 20"><path d="M0-10Q1.5-1.5 10 0Q1.5 1.5 0 10Q-1.5 1.5-10 0Q-1.5-1.5 0-10Z"/></symbol>
 <symbol id="rays" viewBox="-10 -10 20 20"><path d="M4.6-4.6l2.2-2.2M4.6 4.6l2.2 2.2M-4.6 4.6l-2.2 2.2M-4.6-4.6l-2.2-2.2" fill="none" stroke-width="1.1" stroke-linecap="round" style="stroke:var(--star)"/><circle cy="-9" r=".9"/><circle cx="9" r=".9"/><circle cy="9" r=".9"/><circle cx="-9" r=".9"/></symbol>
 <symbol id="eagle" viewBox="-52 -14 104 30"><path d="M0-7C2-7 3-5 3.5-3C10-5 18-9 28-10C36-11 42-11 46-10.5L50-9.5L46-8L49.5-6.5L45-5.5L48-3.5L43-3C36-1 26 0 18 1.5C12 2.5 7 3.5 5 5L8 12L0 13L-8 12L-5 5C-7 3.5-12 2.5-18 1.5C-26 0-36-1-43-3L-48-3.5L-45-5.5L-49.5-6.5L-46-8L-50-9.5L-46-10.5C-42-11-36-11-28-10C-18-9-10-5-3.5-3C-3-5-2-7 0-7Z"/></symbol>
-<g id="palm"><path d="M0 0C-6-50 6-110 4-170" fill="none" stroke-width="13" stroke-linecap="round" style="stroke:var(--trunk)"/><path d="M-4-30l10-6M-3-60l10-6M-1-90l10-6M1-120l10-6M3-148l9-6" stroke-width="2.5" class="sd3"/><path d="M4-170C40-190 80-180 104-150C76-164 40-168 4-170Z" class="fg"/><path d="M4-170C-30-192-72-184-98-154C-68-166-34-170 4-170Z" class="fg"/><path d="M4-170C30-150 52-120 58-88C40-118 24-140 4-170Z" class="fg"/><path d="M4-170C-22-150-46-122-54-92C-34-120-18-142 4-170Z" class="fg"/><path d="M4-170C10-200 30-222 56-230C34-212 20-194 4-170Z" class="fg"/><path d="M4-170C-4-200-22-220-48-226C-28-210-14-192 4-170Z" class="fg"/><circle cx="12" cy="-156" r="5" class="fd"/><circle cx="19" cy="-150" r="5" class="fd"/><circle cx="7" cy="-149" r="5" class="fd"/></g>
+<g id="palm"><path d="M0 0C-6-50 6-110 4-170" fill="none" stroke-width="13" stroke-linecap="round" style="stroke:var(--trunk)"/><path d="M-4-30l10-6M-3-60l10-6M-1-90l10-6M1-120l10-6M3-148l9-6" stroke-width="2.5" class="sd3"/><g transform="translate(4 -170)"><g class="crown"><g transform="translate(-4 170)"><path d="M4-170C40-190 80-180 104-150C76-164 40-168 4-170Z" class="fg"/><path d="M4-170C-30-192-72-184-98-154C-68-166-34-170 4-170Z" class="fg"/><path d="M4-170C30-150 52-120 58-88C40-118 24-140 4-170Z" class="fg"/><path d="M4-170C-22-150-46-122-54-92C-34-120-18-142 4-170Z" class="fg"/><path d="M4-170C10-200 30-222 56-230C34-212 20-194 4-170Z" class="fg"/><path d="M4-170C-4-200-22-220-48-226C-28-210-14-192 4-170Z" class="fg"/></g></g></g><circle cx="12" cy="-156" r="5" class="fd"/><circle cx="19" cy="-150" r="5" class="fd"/><circle cx="7" cy="-149" r="5" class="fd"/></g>
 </defs></svg>
 
 <style>
@@ -117,7 +119,10 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 .scene{position:absolute;inset:0;width:100%;height:100%;display:block}
 [dir=rtl] .scene{transform:scaleX(-1)}
 .steam{animation:steam 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
-.hero-t{pointer-events:none}.hero-t a,.hero-t button,.hero-t h1,.hero-t p{pointer-events:auto}.hn{max-width:fit-content}
+/* only links and buttons in the hero text, and the stars, tent and rug pieces in the scene, take the pointer;
+   the headline, sun, palms and dunes let it through, so every star can sparkle wherever it sits */
+.hero-t{pointer-events:none}.hero-t a,.hero-t button{pointer-events:auto}.hn{max-width:fit-content}
+.scene{pointer-events:none}.scene .st,.scene .tentG,.scene .lift{pointer-events:auto}
 .tentG{cursor:pointer;outline:none}.tentG:focus-visible .fk{stroke:var(--saf);stroke-width:4}
 /* tent door: open by day and closed at night; hover closes it by day and opens it at night; click, tap or Enter flips the resting state (.alt) */
 .tentG{--door:scaleX(.14)}.tentG.alt{--door:none}
@@ -145,6 +150,13 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 /* eagles soar in the daytime sky only */
 .egl{transform-box:fill-box;transform-origin:center;animation:soar 9s ease-in-out infinite}
 .egl.eg2{animation-duration:11s;animation-delay:-4s}.egl.eg3{animation-duration:13s;animation-delay:-8s}
+.egl.eg4{animation-duration:10s;animation-delay:-3s}.egl.eg5{animation-duration:12s;animation-delay:-6s}.egl.eg6{animation-duration:8s;animation-delay:-2s}
+/* flocks cross the sky from right to left and loop; each bird flaps on its own beat (wings flip down and back) */
+.flock{animation:flock 24s linear infinite}.flock.fl2{animation-duration:34s;animation-delay:-15s}
+@keyframes flock{0%{transform:translate(700px,10px)}50%{transform:translate(-100px,-14px)}100%{transform:translate(-900px,6px)}}
+.bd{transform-box:fill-box;transform-origin:center;animation:flapw .42s ease-in-out infinite alternate}
+.bd:nth-child(2){animation-delay:-.15s}.bd:nth-child(3){animation-delay:-.3s;animation-duration:.48s}.bd:nth-child(4){animation-delay:-.22s;animation-duration:.38s}.bd:nth-child(5){animation-delay:-.08s;animation-duration:.46s}
+@keyframes flapw{from{transform:scaleY(1)}to{transform:scaleY(-.55)}}
 @keyframes soar{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(16px,-7px) rotate(-4deg)}}
 :root[data-theme=dark] .eagles{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme]) .eagles{display:none}}
@@ -155,6 +167,36 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 .shoot{opacity:0}.hero.shooting .shoot{animation:shoot 1.4s ease-out 1}
 @keyframes shoot{0%{opacity:0;transform:translate(240px,40px)}15%{opacity:1}100%{opacity:0;transform:translate(640px,170px)}}
 @keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-14px)}}
+/* a shooting star crosses the night sky every 11 seconds (it is invisible by day, like the stars) */
+.shoot2{opacity:0;animation:shoot2 11s ease-out 3s infinite}
+@keyframes shoot2{0%{opacity:0;transform:translate(600px,24px)}2%{opacity:1}11%,100%{opacity:0;transform:translate(940px,134px)}}
+/* palms sway in gusts of wind, each at its own pace, from the foot of the trunk, while the fronds flutter around the top of the trunk.
+   The two palms with coconuts are swayed by the script instead, so each coconut hangs from its moving cluster (this CSS is the fallback). */
+.sway{animation:sway 4.6s ease-in-out infinite alternate}.sway.w2{animation-duration:6s;animation-delay:-2s}.sway.w3{animation-duration:3.8s;animation-delay:-1s}
+@keyframes sway{0%{transform:rotate(-3deg)}35%{transform:rotate(2.6deg)}60%{transform:rotate(.8deg)}100%{transform:rotate(4.2deg)}}
+.crown{animation:crown 2.2s ease-in-out infinite alternate;animation-delay:var(--cd,0s)}
+@keyframes crown{from{transform:rotate(-3.5deg) scale(1,.97)}to{transform:rotate(3deg) scale(1,1.03)}}
+/* the two trays stand out from the rug: a cardamom-green plate for the dates, a rose-clay tray for the cups, each with a dark edge and a shadow on the rug */
+.tsh{fill:rgba(25,12,5,.42)}
+.tray1{fill:var(--car);stroke:var(--tent);stroke-width:1.3}.rim1{stroke:var(--leaf)}
+.tray2{fill:var(--rose);stroke:var(--tent);stroke-width:1.3}.rim2{stroke:var(--date)}
+/* light glints drift across the pond */
+.rip{animation:rip 3.5s ease-in-out infinite alternate}
+@keyframes rip{from{transform:translateX(-5px);opacity:.3}to{transform:translateX(6px);opacity:.75}}
+/* coconuts: the script moves them (grow, fall, bounce, roll off the right edge); hidden until it does */
+.coco{transform:scale(0)}
+@media(prefers-reduced-motion:reduce){.coco{display:none}}
+/* rug pieces lift when hovered, or tapped on a phone (.up): the dates and the cups rise, and the dallah lifts and pours into the first cup.
+   A still, invisible hit area (.lh) keeps the hover steady while the piece moves away from the pointer. */
+.lift{cursor:pointer}.lh{fill:transparent}
+.lift .mv{transition:transform .55s cubic-bezier(.3,1.45,.55,1)}
+@media(hover:hover){.lift:hover .mv{transform:var(--up)}}.lift.up .mv{transform:var(--up)}
+.dates{--up:translateY(-16px) scale(1.06)}.dates .mv{transform-box:fill-box;transform-origin:50% 100%}
+.cups{--up:translateY(-11px)}
+.pot{--up:translateY(-28px) rotate(35deg)}
+.pour{fill:none;stroke:#C1872B;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:120;stroke-dashoffset:120;transition:stroke-dashoffset .12s}
+.pot.up~.pour{stroke-dashoffset:0;transition:stroke-dashoffset .5s ease-in .45s}.pot.up~.steam{visibility:hidden}
+@media(hover:hover){.pot:hover~.pour{stroke-dashoffset:0;transition:stroke-dashoffset .5s ease-in .45s}.pot:hover~.steam{visibility:hidden}}
 @media(min-width:901px) and (max-height:820px){.hero-t{padding-top:28px}.hero h1{font-size:clamp(38px,4vw,48px);max-width:22ch}.hero .lead{max-width:58ch}.ctas{margin-top:18px}}
 @media(max-width:900px){.hero{min-height:0}.hero-t{padding-bottom:270px}}
 @media(max-width:600px){.hero h1{font-size:34px;max-width:none}.hero-t{padding-top:28px}.ctas .btn{padding-inline:18px}}
@@ -172,13 +214,22 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 <g class="stars" id="stars1" style="fill:var(--star);opacity:calc(.85 + .15*var(--sp,0))"></g>
 <g class="stars" id="stars2" style="fill:var(--star);opacity:var(--sp,0)"></g>
 <line class="shoot" x1="0" y1="0" x2="70" y2="22" stroke-width="2.5" stroke-linecap="round" style="stroke:var(--star)"/>
+<line class="shoot2" x1="0" y1="0" x2="62" y2="20" stroke-width="2.2" stroke-linecap="round" style="stroke:var(--star)"/>
 <g class="sunG"><circle cx="1000" cy="180" r="118" style="fill:var(--saf);opacity:.16"/><circle cx="1000" cy="180" r="64" style="fill:var(--sun)"/></g>
-<g class="eagles fb" style="opacity:.85"><g transform="translate(742 266) scale(.66)"><use class="egl" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(858 228) scale(.5) rotate(-8)"><use class="egl eg2" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(1135 245) scale(.42) rotate(6)"><use class="egl eg3" href="#eagle" x="-52" y="-14" width="104" height="30"/></g></g>
+<g class="eagles fb" style="opacity:.85"><g transform="translate(742 266) scale(.66)"><use class="egl" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(858 228) scale(.5) rotate(-8)"><use class="egl eg2" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(1135 245) scale(.42) rotate(6)"><use class="egl eg3" href="#eagle" x="-52" y="-14" width="104" height="30"/></g>
+<g transform="translate(962 122) scale(.34) rotate(-4)"><use class="egl eg4" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(1178 160) scale(.3) rotate(5)"><use class="egl eg5" href="#eagle" x="-52" y="-14" width="104" height="30"/></g><g transform="translate(645 330) scale(.4) rotate(-5)"><use class="egl eg6" href="#eagle" x="-52" y="-14" width="104" height="30"/></g>
+<!-- two flocks of small birds fly across the sky, flapping as they go: a V of five up high, three lower down -->
+<g class="flock"><use class="bd" href="#bird" x="606" y="88" width="30" height="15"/><use class="bd" href="#bird" x="636" y="72" width="27" height="13.5"/><use class="bd" href="#bird" x="664" y="58" width="24" height="12"/><use class="bd" href="#bird" x="638" y="106" width="27" height="13.5"/><use class="bd" href="#bird" x="667" y="122" width="24" height="12"/></g>
+<g class="flock fl2"><use class="bd" href="#bird" x="700" y="196" width="22" height="11"/><use class="bd" href="#bird" x="725" y="185" width="19" height="9.5"/><use class="bd" href="#bird" x="727" y="207" width="19" height="9.5"/></g></g>
 <path d="M0 470C140 430 300 440 450 462C600 484 700 438 860 430C1010 422 1110 450 1200 444V640H0Z" class="fd1"/>
-<g transform="translate(-80 0)"><use href="#palm" transform="translate(1040 548) scale(.86)"/><use href="#palm" transform="translate(1232 552) scale(.92)"/><use href="#palm" transform="translate(1112 550)"/><use href="#palm" transform="translate(1188 562) scale(.72)"/><use href="#palm" transform="translate(1150 570) scale(.56)"/></g>
+<g transform="translate(-80 0)"><g transform="translate(1040 548) scale(.86)"><use class="sway" id="palm-a" href="#palm" style="--cd:-.4s"/></g><g transform="translate(1232 552) scale(.92)"><use class="sway w2" href="#palm" style="--cd:-1.5s"/></g><g transform="translate(1112 550)"><use class="sway w3" id="palm-b" href="#palm" style="--cd:-1s"/></g><g transform="translate(1188 562) scale(.72)"><use class="sway w2" href="#palm" style="--cd:-1.9s"/></g><g transform="translate(1150 570) scale(.56)"><use class="sway" href="#palm" style="--cd:-.7s"/></g></g>
+<!-- coconuts, drawn at 0,0 and moved by the script. data-at: the fruit cluster, then the foot of its palm (the point the palm sways from), in scene units.
+     They sit behind the middle dune, so they roll along its crest -->
+<g class="coco" data-at="971 417 960 548" data-palm="palm-a"><circle r="7.5" class="fd"/><g class="fk"><circle cx="1.8" cy="2.2" r="1.15"/><circle cx="4.4" cy=".5" r="1.15"/><circle cx="4" cy="3.7" r="1.15"/></g></g>
+<g class="coco" data-at="1045 398 1032 550" data-palm="palm-b"><circle r="7.5" class="fd"/><g class="fk"><circle cx="1.8" cy="2.2" r="1.15"/><circle cx="4.4" cy=".5" r="1.15"/><circle cx="4" cy="3.7" r="1.15"/></g></g>
 <path d="M0 530C180 490 360 498 540 516C720 534 860 500 1020 498C1110 497 1160 506 1200 512V640H0Z" class="fd2"/>
 <g class="fg"><circle cx="282" cy="530" r="9"/><circle cx="294" cy="525" r="11"/><circle cx="307" cy="531" r="8"/><circle cx="462" cy="531" r="7"/><circle cx="473" cy="527" r="9"/><circle cx="536" cy="530" r="8"/><circle cx="549" cy="524" r="11"/><circle cx="562" cy="530" r="9"/></g>
-<ellipse cx="440" cy="541" rx="178" ry="13" class="pond"/><path d="M300 537h40M478 544h52M566 538h26" stroke-width="2" stroke-linecap="round" class="sw" style="opacity:.55"/>
+<ellipse cx="440" cy="541" rx="178" ry="13" class="pond"/><path class="rip sw" d="M300 537h40M478 544h52M566 538h26" stroke-width="2" stroke-linecap="round" style="opacity:.55"/>
 <path d="M266 550l-5-13M271 551v-15M276 550l5-12M512 556l-3-10M517 557l1-12M522 556l4-9M603 548l-4-12M608 549l1-14M613 548l5-11" fill="none" stroke-width="2.6" stroke-linecap="round" class="sg"/>
 <g class="tentG" id="tent" tabindex="0" role="button" aria-label="Open or close the tent door" transform="translate(-60 0)">
 <path d="M748 490L690 566M1012 490L1078 566" stroke-width="2.5" class="sk"/>
@@ -195,19 +246,25 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 <g transform="translate(-110 0)">
 <polygon points="250,592 680,592 650,630 220,630" fill="url(#sadu)"/>
 <path d="M226 630v6M242 630v6M258 630v6M274 630v6M290 630v6M306 630v6M322 630v6M338 630v6M354 630v6M370 630v6M386 630v6M402 630v6M418 630v6M434 630v6M450 630v6M466 630v6M482 630v6M498 630v6M514 630v6M530 630v6M546 630v6M562 630v6M578 630v6M594 630v6M610 630v6M626 630v6M642 630v6" stroke-width="2" class="sd3"/>
-<ellipse cx="292" cy="608" rx="40" ry="10.5" class="fw"/><path d="M252 608a40 10.5 0 0 0 80 0" fill="none" stroke-width="2.5" class="ss"/>
+<g class="lift dates"><rect class="lh" x="248" y="580" width="88" height="40"/><ellipse class="tsh" cx="294" cy="613" rx="43" ry="9.5"/><g class="mv">
+<ellipse cx="292" cy="608" rx="40" ry="10.5" class="tray1"/><path d="M252 608a40 10.5 0 0 0 80 0" fill="none" stroke-width="3" class="rim1"/>
 <g class="fd"><ellipse cx="276" cy="602" rx="7.5" ry="4.4" transform="rotate(-15 276 602)"/><ellipse cx="291" cy="600" rx="7.5" ry="4.4" transform="rotate(10 291 600)"/><ellipse cx="306" cy="603" rx="7.5" ry="4.4" transform="rotate(-8 306 603)"/><ellipse cx="283" cy="607" rx="7.5" ry="4.4" transform="rotate(20 283 607)"/><ellipse cx="299" cy="608" rx="7.5" ry="4.4" transform="rotate(-20 299 608)"/></g>
+</g></g>
 <g class="fon"><circle cx="488" cy="560" r="48" style="fill:#F2B54A;opacity:.22"/></g>
 <g class="fon" transform="translate(488 572) scale(1.4) translate(-488 -572)"><path class="fl" d="M460 572c-6-10 2-18 0-30c9 8 13 17 7 30z" style="fill:#E8672A"/><path class="fl f2" d="M514 572c-4-12 4-17 2-28c9 8 11 19 4 28z" style="fill:#F2A33A"/><path class="fl f3" d="M469 572c-2-8 4-12 4-21c6 6 8 15 4 21z" style="fill:#F7C65A"/><path class="fl f2" d="M505 572c-2-8 4-12 4-19c5 6 6 13 3 19z" style="fill:#E8672A"/></g>
-<use href="#i-coffee" x="440" y="486" width="96" height="96"/>
+<!-- the dallah, drawn around the middle of its base (484,573) so it tilts from there when it pours -->
+<g class="lift pot" transform="translate(484 573)"><rect class="lh" x="-34" y="-112" width="114" height="112"/><g class="mv"><use href="#i-coffee" x="-44" y="-87" width="96" height="96"/></g></g>
 <path d="M450 572h76l-6 18h-64z" style="fill:var(--metal)"/><path d="M445 566h86v7h-86z" style="fill:var(--metal2)"/><path d="M462 589v8M514 589v8" stroke-width="4" style="stroke:var(--metal)"/>
 <g class="fon" style="fill:#F26B2A"><circle cx="452" cy="566" r="3"/><circle cx="462" cy="565" r="2.5" style="fill:#F7C65A"/><circle cx="516" cy="565" r="2.8"/><circle cx="525" cy="566" r="2.4" style="fill:#F7C65A"/></g>
 <g class="foff"><circle cx="452" cy="566" r="3" style="fill:#7A3A26"/><circle cx="462" cy="565" r="2.5" style="fill:#5A4038"/><circle cx="516" cy="565" r="2.8" style="fill:#7A3A26"/><circle cx="525" cy="566" r="2.4" style="fill:#5A4038"/></g>
 <g class="smoke"><path d="M462 548c-8-14 8-22 0-38c-8-14 6-24 0-36"/><path class="sm2" d="M516 546c8-14-6-22 2-36c8-14-6-24 2-36"/><path class="sm3" d="M490 528c-6-12 6-20 0-32"/></g>
 <path class="steam" d="M535 506c-7-10 7-15 0-25c-7-10 5-15 0-22" fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--mut)"/>
-<ellipse cx="603" cy="611" rx="54" ry="9.5" class="fs"/><path d="M549 611a54 9.5 0 0 0 108 0" fill="none" stroke-width="2.5" class="sbr"/>
+<path class="pour" d="M559 521C566 521 570.5 534 571 598"/>
+<ellipse class="tsh" cx="605" cy="616" rx="57" ry="9"/><ellipse cx="603" cy="611" rx="54" ry="9.5" class="tray2"/><path d="M549 611a54 9.5 0 0 0 108 0" fill="none" stroke-width="3" class="rim2"/>
+<g class="lift cups"><rect class="lh" x="556" y="584" width="94" height="31"/><g class="mv">
 <g class="fw"><path d="M560 598h22l-3 13h-16z"/><path d="M592 600h22l-3 13h-16z"/><path d="M624 598h22l-3 13h-16z"/></g>
 <path d="M560 598h22M592 600h22M624 598h22" stroke-width="3" class="ss"/>
+</g></g>
 </g>
 </svg>
 </section>
@@ -227,6 +284,30 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 <a class="ssn" href="#workshops"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sadu"/></svg><div><p class="when" data-t="s1a">December to January</p><h3 data-t="s1b">Festival workshops</h3><p data-t="s1c">Visitors book hands-on sessions with cultivator families at Liwa Festival.</p></div></a>
 <a class="ssn" href="#gifts"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-box"/></svg><div><p class="when" data-t="s2a">All year</p><h3 data-t="s2b">Company gift boxes</h3><p data-t="s2c">Companies order handmade boxes for National Day, Ramadan and Eid.</p></div></a>
 <a class="ssn" href="#retreats"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-tent"/></svg><div><p class="when" data-t="s3a">February to November</p><h3 data-t="s3b">Team retreats</h3><p data-t="s3c">Schools and companies spend a day or a night in Al Dhafra with our cultivators.</p></div></a>
+</div></section>
+
+<style>
+/* a little history of Al Dhafra: the story on the left, three short facts on the right; one column on tablets and phones */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 48px;align-items:start}
+.about h2{margin-top:4px}.about .lead+.lead{margin-top:14px}
+.facts{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.fact{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border-radius:20px;padding:16px}
+.fact .ico{background:var(--card)}
+.fact h3{font-size:19px;margin:2px 0 4px}.fact p{color:var(--mut);font-size:15px}
+@media(max-width:900px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band about sandy" aria-labelledby="ab-h"><div class="wrap">
+<div>
+<p class="when" data-t="ab0">A little history</p>
+<h2 id="ab-h" data-t="abh">Al Dhafra, where these crafts come from</h2>
+<p class="lead" data-t="ab1">Al Dhafra is the largest region of Abu Dhabi: high dunes, oases and coast that reach west to Saudi Arabia and south into the Empty Quarter. Until 2017 it was called the Western Region.</p>
+<p class="lead" data-t="ab2">For generations, families here lived by the seasons: summers in the Liwa date gardens for the harvest, and the cooler months in the open desert with their camels and goats. Women wove tents and rugs from sheep's wool, goat hair and camel hair, palm fronds became mats and baskets, and every guest was welcomed with coffee and dates. Parents passed these skills to their children, and they are the same crafts our cultivators teach today.</p>
+</div>
+<ul class="facts">
+<li class="fact"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-palm"/></svg><div><h3 data-t="ab3">Liwa Oasis</h3><p data-t="ab4">A crescent of date farms and villages on the edge of the Empty Quarter, and the ancestral home of the Bani Yas, the tribe of Abu Dhabi's ruling family.</p></div></li>
+<li class="fact"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-dune"/></svg><div><h3 data-t="ab5">Moreeb Dune</h3><p data-t="ab6">About 300 metres high and one of the tallest dunes in the world. Liwa Festival is held there every winter.</p></div></li>
+<li class="fact"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sadu"/></svg><div><h3 data-t="ab7">Living heritage</h3><p data-t="ab8">UNESCO lists Sadu weaving and talli as heritage in urgent need of safeguarding, and Arabic coffee and the majlis as part of the cultural heritage of humanity.</p></div></li>
+</ul>
 </div></section>
 </div>
 
@@ -259,6 +340,8 @@ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56
 .by{color:var(--mut);font-size:15px}
 .wmeta{display:flex;flex-wrap:wrap;gap:6px}
 .tag{display:inline-block;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--car) 24%,transparent);color:var(--cari);font-size:14px;white-space:nowrap}
+/* who the workshop suits (age and level) stands out in saffron, so families can spot it first */
+.tag.fam{background:color-mix(in srgb,var(--saf) 42%,transparent);color:var(--ink);font-weight:500}
 .wfoot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:6px}
 .price b{font:700 24px "Reem Kufi",sans-serif;white-space:nowrap}.price span{color:var(--mut);font-size:14px}
 @media(max-width:980px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -307,6 +390,8 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 .sph{font-size:18px}
 .err{color:var(--err);font-size:15px}.err:empty{display:none}
 .msg{display:grid;gap:10px}.msg[hidden]{display:none}.msg textarea{font-size:14px;resize:vertical}.help{font-size:14px;color:var(--mut)}.help b{white-space:nowrap}
+/* under each send button: whose WhatsApp the message goes to, and the note about the request log when it is on */
+.to{font-size:14px;color:var(--mut)}.to b{white-space:nowrap;color:var(--ink);font-weight:600}.to .logn:not([hidden]){display:block}
 .gbar{display:none}
 @media(max-width:900px){.gb{grid-template-columns:1fr;grid-template-areas:"pic" "ctl" "quote"}.gbar{display:flex;position:sticky;bottom:0;z-index:5;justify-content:space-between;gap:12px;margin:16px calc(-1*max(5vw,16px)) 0;padding:12px max(5vw,16px);background:var(--bar);color:#FBF5EC;font-weight:600}}
 @media(max-width:560px){.items,.row2{grid-template-columns:1fr}}
@@ -344,7 +429,8 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 <label><span data-t="qf4">Email (optional)</span><input id="q-em" dir="auto" type="email" inputmode="email" autocomplete="email"></label>
 <p class="err" id="q-err" role="alert"></p>
 <a class="btn" id="q-send" href="#" target="_blank" rel="noopener" data-t="qbtn">Request a quote on WhatsApp</a>
-<div class="msg" id="q-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum"></b></p><textarea id="q-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="q-msg" data-t="copy">Copy message</button></div>
+<p class="to"><span data-t="to-c">Goes straight to the cultivators on WhatsApp, with no middlemen:</span> <b class="wanum" data-wa="gift"></b><span class="logn" data-t="log-n" hidden>A copy is also saved to our team's request log.</span></p>
+<div class="msg" id="q-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum" data-wa="gift"></b></p><textarea id="q-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="q-msg" data-t="copy">Copy message</button></div>
 </div>
 </div>
 <div class="gbar" id="gbar" aria-live="polite"></div>
@@ -382,7 +468,8 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 <p class="note" id="r-note"></p>
 <p class="err" id="r-err" role="alert"></p>
 <a class="btn" id="r-send" href="#" target="_blank" rel="noopener" data-t="rbtn">Send enquiry on WhatsApp</a>
-<div class="msg" id="r-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum"></b></p><textarea id="r-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="r-msg" data-t="copy">Copy message</button></div>
+<p class="to"><span data-t="to-c">Goes straight to the cultivators on WhatsApp, with no middlemen:</span> <b class="wanum" data-wa="ret"></b><span class="logn" data-t="log-n" hidden>A copy is also saved to our team's request log.</span></p>
+<div class="msg" id="r-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum" data-wa="ret"></b></p><textarea id="r-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="r-msg" data-t="copy">Copy message</button></div>
 </form>
 </div>
 <p class="sample" data-t="samp3">Sample packages and prices.</p>
@@ -415,13 +502,15 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 <div class="full msg" style="display:grid;gap:12px">
 <p class="err" id="s-err" role="alert"></p>
 <a class="btn" id="s-send" href="#" target="_blank" rel="noopener" data-t="svbtn">Send answers on WhatsApp</a>
-<div class="msg" id="s-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum"></b></p><textarea id="s-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="s-msg" data-t="copy">Copy message</button></div>
+<p class="to"><span data-t="to-t">Goes straight to our team on WhatsApp:</span> <b class="wanum" data-wa="fb"></b><span class="logn" data-t="log-n" hidden>A copy is also saved to our team's request log.</span></p>
+<div class="msg" id="s-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum" data-wa="fb"></b></p><textarea id="s-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="s-msg" data-t="copy">Copy message</button></div>
 </div>
 </form>
 </div></section>
 
 <style>
-/* team cards reuse the cultivator card (.mcard, .mtop, .av.face): cream cards on the dune-gold page */
+/* team cards reuse the cultivator card (.mcard, .mtop, .av.face): cream cards on a clay page, like Retreats */
+.teamb{background:var(--card)}
 .tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
 .tcard{justify-content:center}
 @media(max-width:900px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -429,12 +518,12 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 /* feedback: a wide light-green card under the team (the youth co-op green from the cultivators page);
    the feedback box on the left, name and button stacked on the right */
 .fbk{background:color-mix(in srgb,var(--car) 26%,var(--bg));border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px 24px;align-items:end;margin-top:36px}
-.fbk>.fbhead,.fbk>.err,.fbk>.msg{grid-column:1/-1}.fbhead{display:grid;gap:4px}
+.fbk>.fbhead,.fbk>.to,.fbk>.err,.fbk>.msg{grid-column:1/-1}.fbhead{display:grid;gap:4px}
 .fbk textarea{resize:vertical;min-height:104px}
 .fbside{display:grid;gap:12px}
 @media(max-width:760px){.fbk{grid-template-columns:1fr;padding:20px}}
 </style>
-<section class="band sandy" id="team" data-page="team" hidden><div class="wrap">
+<section class="band teamb" id="team" data-page="team" hidden><div class="wrap">
 <h2 data-t="tmh">Meet the team</h2>
 <p class="lead" data-t="tml">The five of us who designed and built Majlis &amp; Makers for the Tatweer Hackathon 2026.</p>
 <div class="tgrid" id="tgrid"></div>
@@ -442,23 +531,27 @@ input[type=range]{padding:0;border:0;min-height:44px;accent-color:#B47817;backgr
 <div class="fbhead"><h3 data-t="fbh">Share your feedback</h3><p class="by" data-t="fbl">Tell us what you liked or what we could do better. It goes straight to our team on WhatsApp.</p></div>
 <label><span data-t="fb1">Your feedback</span><textarea id="f-text" dir="auto" rows="3" maxlength="1000"></textarea></label>
 <div class="fbside"><label><span data-t="fb2">Your name (optional)</span><input id="f-name" dir="auto" autocomplete="name"></label><a class="btn" id="f-send" href="#" target="_blank" rel="noopener" data-t="fbbtn">Send feedback on WhatsApp</a></div>
+<p class="to"><span data-t="to-t">Goes straight to our team on WhatsApp:</span> <b class="wanum" data-wa="fb"></b><span class="logn" data-t="log-n" hidden>A copy is also saved to our team's request log.</span></p>
 <p class="err" id="f-err" role="alert"></p>
-<div class="msg" id="f-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum"></b></p><textarea id="f-msg" readonly rows="8"></textarea><button type="button" class="btn ghost" data-copy="f-msg" data-t="copy">Copy message</button></div>
+<div class="msg" id="f-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum" data-wa="fb"></b></p><textarea id="f-msg" readonly rows="8"></textarea><button type="button" class="btn ghost" data-copy="f-msg" data-t="copy">Copy message</button></div>
 </form>
 </div></section>
 </main>
 
 <style>
 .foot{background:var(--bar);color:#F3E6D3;padding:32px max(5vw,16px) 40px}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:flex-start}
 .foot b{font:700 22px "Reem Kufi",sans-serif;color:#FBF5EC}
 .foot p{font-size:15px}
-.foot a{display:inline-block;padding:10px 0;color:#FBF5EC;font-weight:600;text-decoration:underline;text-decoration-color:#D99A2B;text-underline-offset:4px}
+.foot a{display:inline-block;padding:6px 0;color:#FBF5EC;font-weight:600;text-decoration:underline;text-decoration-color:#D99A2B;text-underline-offset:4px}
+/* every service with its own WhatsApp number, so each message goes straight to the people who run it */
+.wal{display:grid;grid-template-columns:minmax(0,auto) auto;gap:0 20px;align-items:center;margin:6px 0 0;font-size:15px}
+.wal dt{color:#E2CDB4}.wal dd{margin:0;white-space:nowrap}
 </style>
 <svg class="sadu" aria-hidden="true"><rect width="100%" height="26" fill="url(#sadu)"/></svg>
 <footer class="foot"><div class="wrap">
 <div><b data-t="brand">Majlis &amp; Makers</b><p data-t="ft1">A Tatweer Hackathon 2026 project from Al Dhafra.</p></div>
-<p><span data-t="ft2">Questions? WhatsApp us:</span> <a class="wanum" id="wa-i" href="#" target="_blank" rel="noopener" dir="ltr"></a></p>
+<div><p data-t="ft2">Questions? WhatsApp us directly, with no middlemen:</p><dl class="wal" id="wal"></dl></div>
 </div></footer>
 
 <style>
@@ -486,17 +579,26 @@ dialog::backdrop{background:rgba(29,21,17,.6)}
 <div class="tot"><span data-t="d-total">Total</span><b id="bk-total"></b></div>
 <p class="err" id="bk-err" role="alert"></p>
 <a class="btn" id="bk-send" href="#" target="_blank" rel="noopener" data-t="d-send">Send booking on WhatsApp</a>
-<div class="msg" id="bk-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum"></b></p><textarea id="bk-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="bk-msg" data-t="copy">Copy message</button></div>
+<p class="to"><span data-t="to-c">Goes straight to the cultivators on WhatsApp, with no middlemen:</span> <b class="wanum" data-wa="ws1"></b><span class="logn" data-t="log-n" hidden>A copy is also saved to our team's request log.</span></p>
+<div class="msg" id="bk-box" hidden><p class="help"><span data-t="d-help">If WhatsApp doesn't open, please copy this message and send it to</span> <b class="wanum" data-wa="ws1"></b></p><textarea id="bk-msg" readonly rows="12"></textarea><button type="button" class="btn ghost" data-copy="bk-msg" data-t="copy">Copy message</button></div>
 </form>
 </dialog>
 
 <script>
 {
-const WA='971561828142',WA_TXT='+971 56 182 8142';
+/* WhatsApp numbers: each service goes straight to the people who run it, with no middlemen.
+   Each entry: [digits only, for the link; how it is shown]. Workshops pick ws1 or ws2 with their wa field in W. */
+const WA={ws1:['971556336421','+971 55 633 6421'],ws2:['971569650272','+971 56 965 0272'],gift:['971561828142','+971 56 182 8142'],ret:['971568402757','+971 56 840 2757'],fb:['971506770925','+971 50 677 0925']};
+/* request log: paste the Google Apps Script web app URL here (README, "Request log") to save a copy of every form to a Google Sheet; leave it empty to keep it off */
+const LOG_URL='https://script.google.com/macros/s/AKfycbxpoE0WjSsKbJRmTtO8k-OWu56Ga2k8cqwosyZDa9RNgBPPlDi4Ij1FWImjk-lqzAN_Xw/exec';
 const $=id=>document.getElementById(id);
 const AR={brand:'مجلس وصُنّاع',n0:'الرئيسية',n1:'الورش',n2:'رُعاة الحِرَف',n3:'صناديق الهدايا',n4:'رحلات الفرق',n5:'فريقنا',n6:'الاستبيان',
 h1:'تعلّم الحرفة التقليدية مباشرةً من الأسر التي ترعاها',hl:'ورش عملية في مهرجان ليوا، ثم هدايا للشركات ورحلات للفرق طوال العام. تديرها أسر من الظفرة وشباب التعاونية.',c1:'احجز ورشة',c2:'صمّم صندوق هدايا',hn:'تُقام الورش خلال مهرجان ليوا، من 11 ديسمبر إلى 2 يناير.',
 s1a:'من ديسمبر إلى يناير',s1b:'ورش المهرجان',s1c:'يحجز الزوار جلسات عملية مع أسر رُعاة الحِرَف في مهرجان ليوا.',s2a:'طوال العام',s2b:'صناديق هدايا للشركات',s2c:'تطلب الشركات صناديق مصنوعة يدوياً لليوم الوطني ورمضان والعيد.',s3a:'من فبراير إلى نوفمبر',s3b:'رحلات الفرق',s3c:'تقضي المدارس والشركات يوماً أو ليلة في الظفرة مع رُعاة الحِرَف لدينا.',
+ab0:'نبذة تاريخية',abh:'الظفرة، موطن هذه الحِرَف',ab1:'الظفرة أكبر مناطق إمارة أبوظبي: كثبان شاهقة وواحات وساحل يمتد غرباً حتى السعودية وجنوباً إلى الربع الخالي. وكانت تُعرف بالمنطقة الغربية حتى عام 2017.',ab2:'عاشت الأسر هنا أجيالاً على إيقاع المواسم: الصيف في نخيل ليوا لجني التمر، والأشهر الأبرد في البر مع الإبل والأغنام. نسجت النساء بيوت الشَّعر والبُسُط من صوف الغنم وشعر الماعز ووبر الإبل، وصار سعف النخيل حُصراً وسلالاً، وكان كل ضيف يُستقبل بالقهوة والتمر. توارث الأبناء هذه المهارات عن آبائهم وأمهاتهم، وهي الحِرَف نفسها التي يعلّمها رُعاة الحِرَف لدينا اليوم.',
+ab3:'واحة ليوا',ab4:'هلال من مزارع النخيل والقرى على حافة الربع الخالي، والموطن الأصلي لقبيلة بني ياس التي تنتمي إليها الأسرة الحاكمة في أبوظبي.',ab5:'تل مرعب',ab6:'يرتفع نحو 300 متر، وهو من أعلى الكثبان الرملية في العالم. ويُقام عنده مهرجان ليوا كل شتاء.',ab7:'تراث حيّ',ab8:'أدرجت اليونسكو السدو والتلي في قائمة التراث الذي يحتاج إلى صون عاجل، والقهوة العربية والمجلس في القائمة التمثيلية للتراث الثقافي غير المادي للبشرية.',
+age:'من عمر {n} سنوات',age2:'من عمر {n} عاماً','lv-b':'مناسبة للمبتدئين','lv-i':'تُفضَّل خبرة بسيطة',
+'to-c':'تصل مباشرةً إلى رُعاة الحِرَف عبر واتساب، دون وسطاء:','to-t':'تصل مباشرةً إلى فريقنا عبر واتساب:','log-n':'وتُحفظ نسخة منها في سجلّ الطلبات لدى فريقنا.',
 wh:'ورش في مهرجان ليوا',wl:'مجموعات صغيرة يقودها رُعاة الحِرَف أنفسهم. اختر الورشة، ثم اليوم والوقت، وأرسل الحجز عبر واتساب.',samp1:'رُعاة حِرَف وأسعار تجريبية لتجربتنا في هاكاثون تطوير.',
 mh:'تعرّف على رُعاة الحِرَف',ml:'أسر وشباب من مختلف مناطق الظفرة. كل حجز وكل صندوق يعود عليهم مباشرة.',
 gh:'صمّم صندوق هدايا لفريقك',gl:'مصنوع يدوياً في الظفرة ويغلّفه شباب التعاونية. اختر ما في الصندوق، وشاهد السعر يتغيّر، ثم اطلب عرض سعر.',gp:'ابدأ من',gi:'ماذا في الصندوق',gq:'عدد الصناديق',tiers:'الحد الأدنى 5 صناديق. خصم 5% من 50 صندوقاً، و10% من 150، و15% من 300. توصيل مجاني من 100 صندوق.',gx:'لمسات أخيرة',x1:'بطاقة بشعار شركتك',x2:'شريط سدو بألوان شركتك',x3:'اسم كل شخص على صندوقه',gdl:'التوصيل',x4:'توصيل سريع: جاهز في نحو نصف المدة',
@@ -505,20 +607,21 @@ rh:'أحضر فريقك إلى الظفرة',rl:'من فبراير إلى نوف
 tmh:'تعرّف على الفريق',tml:'نحن الخمسة الذين صمّموا مجلس وصُنّاع وبنوه لهاكاثون تطوير 2026.','tm-n':'عضو الفريق {n}','tm-r':'الاسم والدور قريباً',
 fbh:'شاركنا رأيك',fbl:'أخبرنا بما أعجبك أو بما يمكننا تحسينه. يصل رأيك إلى فريقنا مباشرةً عبر واتساب.',fb1:'رأيك',fb2:'اسمك (اختياري)',fbbtn:'أرسل رأيك عبر واتساب','wa-f':'👋 مرحباً مجلس وصُنّاع! هذه ملاحظاتي:','err-fb':'اكتب ملاحظاتك أولاً.',
 sv:'استبيان سريع للزوار',svl:'خمسة أسئلة تساعدنا على اختبار الفكرة. تصل إجاباتك إلى فريقنا عبر واتساب.',q1:'هل تحجز ورشة كهذه خارج موسم المهرجان؟',q2:'أي حرفة تهمّك أكثر؟',q3:'كم تدفع مقابل ورشة مدتها ساعتان؟',q4:'هل تشتري شركتك أو مدرستك هدايا مصنوعة يدوياً من الظفرة؟',q5:'من أين تزورنا؟','a-y':'نعم','a-m':'ربما','a-n':'لا','a-x':'لست متأكداً',p1:'أقل من 100 درهم',p2:'من 100 إلى 150 درهماً',p3:'من 150 إلى 200 درهم',p4:'أكثر من 200 درهم',f1:'مدينة أبوظبي',f7:'العين',f2:'منطقة الظفرة',f3:'دبي',f4:'الشارقة',f8:'عجمان',f9:'أم القيوين',f10:'رأس الخيمة',f11:'الفجيرة',f6:'خارج الإمارات',svbtn:'أرسل الإجابات عبر واتساب',
-ft1:'مشروع من الظفرة في هاكاثون تطوير 2026.',ft2:'لديك سؤال؟ راسلنا على واتساب:',
+ft1:'مشروع من الظفرة في هاكاثون تطوير 2026.',ft2:'لديك سؤال؟ راسلنا مباشرةً عبر واتساب، دون وسطاء:','fw-w':'الورش ({w})','fw-f':'الاستبيان والملاحظات',
 'd-date':'اليوم','d-time':'الوقت','d-ppl':'عدد الأشخاص','d-name':'اسمك','d-phone':'رقم هاتفك','d-note':'ملاحظة (اختياري)','d-total':'الإجمالي','d-send':'أرسل الحجز عبر واتساب','d-close':'إغلاق','d-help':'إذا لم يفتح واتساب، يُرجى نسخ هذه الرسالة وإرسالها إلى',copy:'انسخ الرسالة',copied:'تم النسخ',
 withm:'مع {m}، {t}',upto:'حتى {n} أشخاص',pp:'للشخص',book:'احجز',tch:'تعلّم:',sup:'تورّد:',yn:'فريق التعاونية الشبابي',yr0:'شباب من الظفرة',yx:'يفحصون الجودة ويجهّزون كل صندوق، ويحصلون على أجر عن كل طلب.',yr1:'فحص الجودة',yr2:'التغليف',yr3:'حسابات الشركات',
 'pre-nd':'صندوق اليوم الوطني','pre-rm':'صندوق رمضان','pre-cf':'لمحبي القهوة',
 off:'خصم {p}%',nodisc:'لا يوجد لأقل من 50 صندوقاً',free:'مجاني',lead1:'10 أيام',lead2:'3 أسابيع',lead3:'5 أسابيع',leadf1:'5 أيام','l-urg':'رسوم الاستعجال','l-boxes':'عدد الصناديق','l-disc':'خصم الكمية','l-del':'التوصيل','l-ready':'جاهز خلال',abox:'للصندوق',gtot:'الإجمالي',sp1:'رُعاة الحِرَف',sp2:'شباب التعاونية',sp3:'المواد والتوصيل',empty:'اختر قطعة واحدة على الأقل لصندوقك.',name:'الاسم',
 est:'التقدير لـ {n} مشاركاً: {m}',rwarn:'تتسع هذه الباقة لـ {a} إلى {b} مشاركاً.',summer:'من يونيو إلى سبتمبر: الجلسات مسائية وفي أماكن مغلقة.','ty-co':'شركة','ty-sc':'مدرسة','ty-un':'جامعة','ty-gv':'جهة حكومية',
-'wa-b':'👋 مرحباً مجلس وصُنّاع! أودّ حجز ورشة:','wa-q':'👋 مرحباً مجلس وصُنّاع! نودّ الحصول على عرض سعر لصناديق الهدايا:','wa-r':'👋 مرحباً مجلس وصُنّاع! نودّ تنظيم رحلة لفريقنا في الظفرة:','wa-s':'👋 مرحباً مجلس وصُنّاع! إليكم إجاباتي على استبيان الزوار:','wa-i':'👋 مرحباً مجلس وصُنّاع! أودّ معرفة المزيد عن ورش الحِرَف وصناديق الهدايا ورحلات الفرق في الظفرة.',
+'wa-b':'👋 مرحباً مجلس وصُنّاع! أودّ حجز ورشة:','wa-q':'👋 مرحباً مجلس وصُنّاع! نودّ الحصول على عرض سعر لصناديق الهدايا:','wa-r':'👋 مرحباً مجلس وصُنّاع! نودّ تنظيم رحلة لفريقنا في الظفرة:','wa-s':'👋 مرحباً مجلس وصُنّاع! إليكم إجاباتي على استبيان الزوار:','wa-iw':'👋 مرحباً مجلس وصُنّاع! لديّ سؤال عن الورش.','wa-ig':'👋 مرحباً مجلس وصُنّاع! لديّ سؤال عن صناديق هدايا الشركات.','wa-ir':'👋 مرحباً مجلس وصُنّاع! لديّ سؤال عن رحلات الفرق في الظفرة.','wa-if':'👋 مرحباً مجلس وصُنّاع! أودّ مشاركة ملاحظاتي.',
 'm-ws':'الورشة','m-day':'اليوم','m-time':'الوقت','m-ppl':'عدد الأشخاص','m-tot':'الإجمالي','m-name':'الاسم','m-phone':'الهاتف','m-note':'ملاحظة','m-co':'الشركة','m-email':'البريد الإلكتروني','m-sub':'الموضوع','m-fast':'توصيل سريع','m-yes':'نعم','m-bx':'عدد الصناديق','m-in':'في كل صندوق','m-ex':'إضافات','m-est':'التقدير','m-org':'الجهة','m-type':'النوع','m-size':'عدد المشاركين','m-mon':'الشهر','m-pk':'الباقة',none:'لا شيء',noans:'بلا إجابة',
 'err-book':'أضف اسمك ورقم هاتفك لإرسال الحجز.','err-quote':'أضف اسم الشركة ورقم الهاتف لطلب عرض السعر.','err-tel':'أدخل رقم هاتف صحيحاً للدولة التي اخترتها.','err-email':'تحقّق من البريد الإلكتروني.','err-ret':'أضف اسم الجهة ورقم تواصل لإرسال الاستفسار.','err-sv':'أجب عن السؤال الأول على الأقل.'};
 const EN={withm:'with {m}, {t}',upto:'Up to {n} people',pp:'per person',book:'Book',tch:'Teaches:',sup:'Supplies:',yn:'Youth co-op team',yr0:'Young people from Al Dhafra',yx:'They check quality, prepare every box, and earn a wage for each order.',yr1:'Quality checks',yr2:'Packing',yr3:'Company accounts',
 'pre-nd':'National Day box','pre-rm':'Ramadan box','pre-cf':'Coffee lovers','qf0-ph':'For example: National Day gifts for our staff','tm-n':'Team member {n}','tm-r':'Name and role coming soon',
 off:'{p}% off',nodisc:'None below 50 boxes',free:'Free',lead1:'10 days',lead2:'3 weeks',lead3:'5 weeks',leadf1:'5 days','l-urg':'Urgent fee','l-boxes':'Boxes','l-disc':'Volume discount','l-del':'Delivery','l-ready':'Ready in',abox:'a box',gtot:'total',sp1:'Cultivators',sp2:'Youth co-op',sp3:'Materials and delivery',empty:'Pick at least one item for your box.',name:'Name',
 est:'Estimate for {n} people: {m}',rwarn:'This package takes {a} to {b} people.',summer:'June to September: sessions run in the evening and indoors.','ty-co':'Company','ty-sc':'School','ty-un':'University','ty-gv':'Government entity',
-'wa-b':"👋 Hello Majlis & Makers! I'd like to book a workshop:",'wa-q':"👋 Hello Majlis & Makers! We'd like a quote for gift boxes:",'wa-r':"👋 Hello Majlis & Makers! We'd like to plan a team retreat in Al Dhafra:",'wa-s':'👋 Hello Majlis & Makers! Here are my answers to your visitor survey:','wa-i':"👋 Hello Majlis & Makers! I'd like to know more about your craft workshops, gift boxes and team retreats in Al Dhafra.",
+'wa-b':"👋 Hello Majlis & Makers! I'd like to book a workshop:",'wa-q':"👋 Hello Majlis & Makers! We'd like a quote for gift boxes:",'wa-r':"👋 Hello Majlis & Makers! We'd like to plan a team retreat in Al Dhafra:",'wa-s':'👋 Hello Majlis & Makers! Here are my answers to your visitor survey:','wa-iw':'👋 Hello Majlis & Makers! I have a question about your workshops.','wa-ig':'👋 Hello Majlis & Makers! I have a question about company gift boxes.','wa-ir':'👋 Hello Majlis & Makers! I have a question about team retreats in Al Dhafra.','wa-if':"👋 Hello Majlis & Makers! I'd like to share some feedback.",
+age:'Ages {n}+',age2:'Ages {n}+','lv-b':'Beginner friendly','lv-i':'Some experience helps','fw-w':'Workshops ({w})','fw-f':'Survey and feedback',
 'm-ws':'Workshop','m-day':'Day','m-time':'Time','m-ppl':'People','m-tot':'Total','m-name':'Name','m-phone':'Phone','m-note':'Note','m-co':'Company','m-email':'Email','tel-ph':'Numbers only','tel-cc':'Country code','m-sub':'Subject','m-fast':'Fast delivery','m-yes':'Yes','m-bx':'Boxes','m-in':'In each box','m-ex':'Extras','m-est':'Estimate','m-org':'Organisation','m-type':'Type','m-size':'Group size','m-mon':'Month','m-pk':'Package',none:'None',noans:'No answer',copied:'Copied',
 'wa-f':"👋 Hello Majlis & Makers! Here's my feedback:",'err-fb':'Write your feedback first.',
 'err-book':'Add your name and phone number to send the booking.','err-quote':'Add your company and a phone number to request a quote.','err-tel':'Enter a valid phone number for the country you picked.','err-email':'Check the email address.','err-ret':'Add your organisation and a contact number to send the enquiry.','err-sv':'Answer at least the first question.'};
@@ -534,13 +637,15 @@ const M=[
 {n:{en:'Hameem date farm',ar:'مزرعة تمور حميم'},g:'m',r:{en:'Family farm',ar:'مزرعة عائلية'},t:{en:'Liwa',ar:'ليوا'},x:{en:'Grows Khalas dates and packs them for gift boxes.',ar:'تزرع تمر الخلاص وتعبّئه لصناديق الهدايا.'}}];
 /* cultivators: g is the portrait in their circle, 'f' for a woman in a shayla or 'm' for a man in ghutra and agal */
 /* photos: give a workshop or gift item img:'images/<file>.jpg' to show that photo (workshop: across the top of the card; gift item: a small square in place of the drawn icon) */
+/* workshops: age is the youngest age the workshop suits (shown as "Ages 8+"), lv the level ('b' beginner friendly, 'i' some experience helps),
+   wa the WhatsApp number its bookings go to (a key of WA), s a short name for the footer */
 const W=[
-{id:'sadu',img:'images/web/sadu.jpg',ic:'i-sadu',p:120,max:8,m:0,n:{en:'Sadu weaving',ar:'النسيج بالسدو'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Weave a small Sadu band on a ground loom and take it home.',ar:'انسج شريط سدو صغيراً على النول الأرضي وخذه معك.'}},
-{id:'coffee',img:'images/web/coffee.jpg',ic:'i-coffee',p:70,max:10,m:1,n:{en:'Arabic coffee roasting',ar:'تحميص القهوة العربية'},d:{en:'1 hour',ar:'ساعة واحدة'},x:{en:'Roast beans over the fire, grind them with cardamom and serve from the dallah.',ar:'حمّص البن على النار واطحنه مع الهيل وقدّمه من الدلّة.'}},
-{id:'pottery',img:'images/web/pottery.jpg',ic:'i-pot',p:110,max:8,m:2,n:{en:'Clay pottery',ar:'صناعة الفخار'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Shape and paint a clay incense burner. It is fired in the kiln and ready to collect the following week.',ar:'شكّل مبخرة من الطين ولوّنها، وتُحرق في الفرن لتستلمها في الأسبوع التالي.'}},
-{id:'khoos',img:'images/web/khoos.jpg',ic:'i-palm',p:90,max:10,m:3,n:{en:'Palm-frond weaving (khoos)',ar:'سفّ الخوص'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Braid dried palm fronds into a small tray, the way Liwa homes have for generations.',ar:'اضفر سعف النخيل المجفف لتصنع طبقاً صغيراً كما تفعل بيوت ليوا منذ أجيال.'}},
-{id:'talli',img:'images/web/talli.jpg',ic:'i-talli',p:95,max:8,m:4,n:{en:'Talli braiding',ar:'التلي'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Learn the silver-thread braid used on sleeves and cuffs, and make a bracelet.',ar:'تعلّم جديلة الخيوط الفضية التي تزيّن الأكمام، واصنع سواراً.'}},
-{id:'luqaimat',img:'images/web/luqaimat.jpg',ic:'i-sweets',p:80,max:10,m:5,n:{en:'Luqaimat and date syrup',ar:'اللقيمات والدبس'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Fry luqaimat with a home cook and finish them with Liwa date syrup.',ar:'اقلِ اللقيمات مع طاهية من البيت وزيّنها بدبس تمر ليوا.'}}];
+{id:'sadu',img:'images/web/sadu.jpg',ic:'i-sadu',p:120,max:8,m:0,age:10,lv:'b',wa:'ws1',s:{en:'Sadu',ar:'السدو'},n:{en:'Sadu weaving',ar:'النسيج بالسدو'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Weave a small Sadu band on a ground loom and take it home.',ar:'انسج شريط سدو صغيراً على النول الأرضي وخذه معك.'}},
+{id:'coffee',img:'images/web/coffee.jpg',ic:'i-coffee',p:70,max:10,m:1,age:12,lv:'b',wa:'ws1',s:{en:'coffee',ar:'القهوة'},n:{en:'Arabic coffee roasting',ar:'تحميص القهوة العربية'},d:{en:'1 hour',ar:'ساعة واحدة'},x:{en:'Roast beans over the fire, grind them with cardamom and serve from the dallah.',ar:'حمّص البن على النار واطحنه مع الهيل وقدّمه من الدلّة.'}},
+{id:'pottery',img:'images/web/pottery.jpg',ic:'i-pot',p:110,max:8,m:2,age:6,lv:'b',wa:'ws1',s:{en:'pottery',ar:'الفخار'},n:{en:'Clay pottery',ar:'صناعة الفخار'},d:{en:'2 hours',ar:'ساعتان'},x:{en:'Shape and paint a clay incense burner. It is fired in the kiln and ready to collect the following week.',ar:'شكّل مبخرة من الطين ولوّنها، وتُحرق في الفرن لتستلمها في الأسبوع التالي.'}},
+{id:'khoos',img:'images/web/khoos.jpg',ic:'i-palm',p:90,max:10,m:3,age:8,lv:'b',wa:'ws2',s:{en:'khoos',ar:'الخوص'},n:{en:'Palm-frond weaving (khoos)',ar:'سفّ الخوص'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Braid dried palm fronds into a small tray, the way Liwa homes have for generations.',ar:'اضفر سعف النخيل المجفف لتصنع طبقاً صغيراً كما تفعل بيوت ليوا منذ أجيال.'}},
+{id:'talli',img:'images/web/talli.jpg',ic:'i-talli',p:95,max:8,m:4,age:12,lv:'i',wa:'ws2',s:{en:'talli',ar:'التلي'},n:{en:'Talli braiding',ar:'التلي'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Learn the silver-thread braid used on sleeves and cuffs, and make a bracelet.',ar:'تعلّم جديلة الخيوط الفضية التي تزيّن الأكمام، واصنع سواراً.'}},
+{id:'luqaimat',img:'images/web/luqaimat.jpg',ic:'i-sweets',p:80,max:10,m:5,age:8,lv:'b',wa:'ws2',s:{en:'luqaimat',ar:'اللقيمات'},n:{en:'Luqaimat and date syrup',ar:'اللقيمات والدبس'},d:{en:'1.5 hours',ar:'ساعة ونصف'},x:{en:'Fry luqaimat with a home cook and finish them with Liwa date syrup.',ar:'اقلِ اللقيمات مع طاهية من البيت وزيّنها بدبس تمر ليوا.'}}];
 const C=[
 {id:'c1',ic:'i-sadu',p:50,m:0,n:{en:'Sadu coaster set of 4',ar:'طقم قواعد سدو (4 قطع)'}},
 {id:'c2',ic:'i-coffee',p:38,m:1,n:{en:'Arabic coffee with cardamom, 250 g',ar:'قهوة عربية بالهيل، 250 غ'}},
@@ -580,9 +685,15 @@ const nf=new Intl.NumberFormat('en-US');
 const money=n=>L==='ar'?nf.format(Math.round(n))+' درهم':'AED '+nf.format(Math.round(n));
 const loc=o=>o[L];
 const sep=()=>L==='ar'?'، ':', ';
-const waLink=msg=>'https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+const waLink=(k,msg)=>'https://wa.me/'+WA[k][0]+'?text='+encodeURIComponent(msg);
 /* WhatsApp message: greeting, then one line per row as "emoji Label: *value*" (WhatsApp shows *…* in bold); '' is a blank line between groups, false skips a row */
 const waMsg=(head,rows)=>[head,'',...rows.filter(r=>r!==false).map(r=>r?`${r[0]} ${tr(r[1])}: ${r[2]?`*${r[2]}*`:''}`.trimEnd():'')].join('\n');
+/* request log: when LOG_URL is set, a form that passes its checks also sends a copy to the Google Sheet (request-log.gs adds it as a row).
+   Column names and the site's own choices (workshop, package, answers...) are in English whatever the page language; what the visitor typed is kept as typed.
+   The same request is logged once per visit, so a double tap doesn't add two rows. */
+const logged=new Set();
+function logReq(type,k,fields){if(!LOG_URL)return;const body=JSON.stringify({type,to:WA[k][1],lang:L,fields});if(logged.has(body))return;logged.add(body);
+try{fetch(LOG_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body}).catch(()=>{})}catch(e){}}
 const DAYS=Array.from({length:23},(_,i)=>new Date(Date.UTC(2026,11,11+i)));
 const dfmt=()=>new Intl.DateTimeFormat(L==='ar'?'ar-AE-u-nu-latn':'en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
 const isWk=d=>{const g=d.getUTCDay();return g===6||g===0};
@@ -593,12 +704,18 @@ document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr
 document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=tr(e.dataset.t)});
 document.querySelectorAll('[data-ph]').forEach(e=>{e.placeholder=tr(e.dataset.ph)});
 document.querySelectorAll('em[data-p]').forEach(e=>{e.textContent='+'+money(+e.dataset.p)+(e.hasAttribute('data-box')?' '+tr('abox'):'')});
-document.querySelectorAll('.wanum').forEach(e=>{e.textContent=WA_TXT;e.setAttribute('dir','ltr')});
+document.querySelectorAll('.wanum').forEach(e=>{e.textContent=WA[e.dataset.wa][1];e.setAttribute('dir','ltr')});
+document.querySelectorAll('.logn').forEach(e=>{e.hidden=!LOG_URL});
 $('lang').textContent=L==='ar'?'English':'عربي';$('lang').lang=L==='ar'?'en':'ar';
-$('wa-i').href=waLink(tr('wa-i'));setTitle();}
+setTitle();}
+
+/* footer: each service and its WhatsApp number; workshops are grouped by the number their bookings go to */
+function renderFoot(){const row=(k,label,msg)=>`<dt>${label}</dt><dd><a href="${waLink(k,tr(msg))}" target="_blank" rel="noopener" dir="ltr">${WA[k][1]}</a></dd>`;
+const ws=[...new Set(W.map(w=>w.wa))].map(k=>row(k,fill(tr('fw-w'),{w:W.filter(w=>w.wa===k).map(w=>loc(w.s)).join(sep())}),'wa-iw'));
+$('wal').innerHTML=ws.join('')+row('gift',tr('n3'),'wa-ig')+row('ret',tr('n4'),'wa-ir')+row('fb',tr('fw-f'),'wa-if')}
 
 function renderW(){
-$('wgrid').innerHTML=W.map(w=>{const m=M[w.m];return `<article class="wcard">${w.img?`<img class="wpic" src="${w.img}" alt="${loc(w.n)}" loading="lazy">`:''}<div class="wtop"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#${w.ic}"/></svg><div><h3>${loc(w.n)}</h3><p class="by">${fill(tr('withm'),{m:loc(m.n),t:loc(m.t)})}</p></div></div><p>${loc(w.x)}</p><div class="wmeta"><span class="tag">${loc(w.d)}</span><span class="tag">${fill(tr('upto'),{n:w.max})}</span></div><div class="wfoot"><p class="price"><b>${money(w.p)}</b> <span>${tr('pp')}</span></p><button class="btn" type="button" data-book="${w.id}">${tr('book')}</button></div></article>`}).join('');}
+$('wgrid').innerHTML=W.map(w=>{const m=M[w.m];return `<article class="wcard">${w.img?`<img class="wpic" src="${w.img}" alt="${loc(w.n)}" loading="lazy">`:''}<div class="wtop"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><use href="#${w.ic}"/></svg><div><h3>${loc(w.n)}</h3><p class="by">${fill(tr('withm'),{m:loc(m.n),t:loc(m.t)})}</p></div></div><p>${loc(w.x)}</p><div class="wmeta"><span class="tag fam">${fill(tr(w.age>10?'age2':'age'),{n:w.age})}</span><span class="tag fam">${tr('lv-'+w.lv)}</span><span class="tag">${loc(w.d)}</span><span class="tag">${fill(tr('upto'),{n:w.max})}</span></div><div class="wfoot"><p class="price"><b>${money(w.p)}</b> <span>${tr('pp')}</span></p><button class="btn" type="button" data-book="${w.id}">${tr('book')}</button></div></article>`}).join('');}
 
 function renderM(){
 $('mgrid').innerHTML=M.map((m,i)=>{const ws=W.filter(w=>w.m===i).map(w=>loc(w.n)),su=C.filter(c=>c.m===i).map(c=>loc(c.n));
@@ -638,7 +755,8 @@ $('bk-times').innerHTML=sl.map(h=>`<label class="chip"><input type="radio" name=
 function bkMsg(){const m=M[bk.w.m],v=id=>$(id).value.trim();
 return waMsg(tr('wa-b'),[['🎨','m-ws',`${loc(bk.w.n)} (${loc(m.n)})`],['📅','m-day',dfmt().format(DAYS[bk.day])],['🕓','m-time',tfmt(bk.slot)],['👥','m-ppl',String(bk.n)],['💰','m-tot',money(bk.w.p*bk.n)],'',['🙋','m-name',v('bk-name')],['📞','m-phone',telVal('bk-phone')],!!v('bk-note')&&['📝','m-note',v('bk-note')]])}
 function bkUpd(){const m=M[bk.w.m];$('dlg-h').textContent=loc(bk.w.n);$('dlg-by').textContent=fill(tr('withm'),{m:loc(m.n),t:loc(m.t)})+sep()+money(bk.w.p)+' '+tr('pp');
-$('bk-n').textContent=bk.n;$('bk-total').textContent=money(bk.w.p*bk.n);const msg=bkMsg();$('bk-msg').value=msg;$('bk-send').href=waLink(msg)}
+$('bk-n').textContent=bk.n;$('bk-total').textContent=money(bk.w.p*bk.n);const msg=bkMsg();$('bk-msg').value=msg;$('bk-send').href=waLink(bk.w.wa,msg);
+dlg.querySelectorAll('.wanum').forEach(e=>{e.dataset.wa=bk.w.wa;e.textContent=WA[bk.w.wa][1]})}
 function openBook(id){bk.w=W.find(w=>w.id===id)||W[0];bk.n=Math.min(bk.n,bk.w.max);$('bk-err').textContent='';$('bk-box').hidden=true;bkDates();bkTimes();bkUpd();
 if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
 function closeBook(){if(dlg.close)dlg.close();else dlg.removeAttribute('open')}
@@ -650,7 +768,8 @@ $('bk-times').addEventListener('change',e=>{bk.slot=+e.target.value;bkUpd()});
 $('bk-minus').addEventListener('click',()=>{bk.n=Math.max(1,bk.n-1);bkUpd()});
 $('bk-plus').addEventListener('click',()=>{bk.n=Math.min(bk.w.max,bk.n+1);bkUpd()});
 ['bk-name','bk-phone','bk-note'].forEach(id=>$(id).addEventListener('input',bkUpd));
-$('bk-send').addEventListener('click',e=>{bkUpd();if(!$('bk-name').value.trim()||!telNum('bk-phone')){e.preventDefault();$('bk-err').textContent=tr('err-book');return}if(!telOk('bk-phone')){e.preventDefault();$('bk-err').textContent=tr('err-tel');return}$('bk-err').textContent='';$('bk-box').hidden=false});
+$('bk-send').addEventListener('click',e=>{bkUpd();if(!$('bk-name').value.trim()||!telNum('bk-phone')){e.preventDefault();$('bk-err').textContent=tr('err-book');return}if(!telOk('bk-phone')){e.preventDefault();$('bk-err').textContent=tr('err-tel');return}$('bk-err').textContent='';$('bk-box').hidden=false;
+logReq('booking',bk.w.wa,{'Workshop':bk.w.n.en,'Cultivator':M[bk.w.m].n.en,'Day':DAYS[bk.day].toISOString().slice(0,10),'Time':bk.slot+':00','People':bk.n,'Total (AED)':bk.w.p*bk.n,'Name':$('bk-name').value.trim(),'Phone':telVal('bk-phone'),'Note':$('bk-note').value.trim()})});
 
 /* gift box */
 const G={items:new Set(),qty:150,logo:false,ribbon:false,name:false,fast:false,pre:'nd'};
@@ -680,7 +799,8 @@ const mk=(ip*.8+(G.ribbon?3:0))*q*f+(G.fast?6*q:0),co=(ip*.2+10+(G.logo?2:0)+(G.
 const empty=!its.length;
 $('g-empty').textContent=empty?tr('empty'):'';
 $('g-per').textContent=empty?'–':money(pb);$('g-tot').textContent=empty?'–':money(tot);
-const lead=G.fast?(q>=300?tr('lead2'):q>=100?tr('lead1'):tr('leadf1')):(q>=300?tr('lead3'):q>=100?tr('lead2'):tr('lead1'));
+const lk=G.fast?(q>=300?'lead2':q>=100?'lead1':'leadf1'):(q>=300?'lead3':q>=100?'lead2':'lead1'),lead=tr(lk);
+G.out={q,its,pb,tot,lk};
 const rows=[[tr('l-boxes'),nf.format(q)],[tr('l-disc'),d?fill(tr('off'),{p:Math.round(d*100)})+' (−'+money(disc)+')':tr('nodisc')],...(G.fast?[[tr('l-urg'),money(urg)]]:[]),[tr('l-del'),del?money(del):tr('free')],[tr('l-ready'),lead]];
 $('g-lines').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
 const parts=[[mk,'var(--rose)',tr('sp1')],[co,'var(--car)',tr('sp2')],[mt,'var(--saf)',tr('sp3')]];
@@ -691,7 +811,7 @@ drawBox(its);
 const v=id=>$(id).value.trim();
 const exl=[G.logo&&tr('x1'),G.ribbon&&tr('x2'),G.name&&tr('x3')].filter(Boolean);
 const msg=waMsg(tr('wa-q'),[!!v('q-sub')&&['📌','m-sub',v('q-sub')],['🏢','m-co',v('q-co')],!!v('q-name')&&['🙋','m-name',v('q-name')],['📞','m-phone',telVal('q-ct')],!!v('q-em')&&['✉️','m-email',v('q-em')],'',['📦','m-bx',nf.format(q)],['🎁','m-in',its.map(c=>loc(c.n)).join(L==='ar'?'؛ ':'; ')],['✨','m-ex',exl.length?exl.join(L==='ar'?'؛ ':'; '):tr('none')],G.fast&&['🚚','m-fast',`${tr('m-yes')} (${lead})`],['💰','m-est',`${money(pb)} ${tr('abox')}${sep()}${money(tot)} ${tr('gtot')}`]]);
-$('q-msg').value=msg;$('q-send').href=waLink(msg);$('q-send').classList.toggle('off',empty)}
+$('q-msg').value=msg;$('q-send').href=waLink('gift',msg);$('q-send').classList.toggle('off',empty)}
 $('g-pre').addEventListener('click',e=>{const b=e.target.closest('[data-pre]');if(b)setPre(b.dataset.pre)});
 $('g-items').addEventListener('change',e=>{const i=e.target;if(i.checked)G.items.add(i.value);else G.items.delete(i.value);G.pre='';syncG()});
 $('g-qty').addEventListener('input',e=>{G.qty=parseInt(e.target.value,10)||0;$('g-qr').value=Math.min(Math.max(G.qty,5),600);calcG()});
@@ -699,7 +819,9 @@ $('g-qty').addEventListener('change',e=>{G.qty=Math.max(5,Math.min(2000,G.qty||5
 $('g-qr').addEventListener('input',e=>{G.qty=+e.target.value;$('g-qty').value=G.qty;calcG()});
 ['logo','ribbon','name','fast'].forEach(k=>$('g-'+k).addEventListener('change',e=>{G[k]=e.target.checked;calcG()}));
 ['q-sub','q-co','q-name','q-ct','q-em'].forEach(id=>$(id).addEventListener('input',calcG));
-$('q-send').addEventListener('click',e=>{calcG();if(!G.items.size){e.preventDefault();$('q-err').textContent=tr('empty');return}if(!$('q-co').value.trim()||!telNum('q-ct')){e.preventDefault();$('q-err').textContent=tr('err-quote');return}if(!telOk('q-ct')){e.preventDefault();$('q-err').textContent=tr('err-tel');return}if($('q-em').value.trim()&&!emOk($('q-em').value.trim())){e.preventDefault();$('q-err').textContent=tr('err-email');return}$('q-err').textContent='';$('q-box').hidden=false});
+$('q-send').addEventListener('click',e=>{calcG();if(!G.items.size){e.preventDefault();$('q-err').textContent=tr('empty');return}if(!$('q-co').value.trim()||!telNum('q-ct')){e.preventDefault();$('q-err').textContent=tr('err-quote');return}if(!telOk('q-ct')){e.preventDefault();$('q-err').textContent=tr('err-tel');return}if($('q-em').value.trim()&&!emOk($('q-em').value.trim())){e.preventDefault();$('q-err').textContent=tr('err-email');return}$('q-err').textContent='';$('q-box').hidden=false;
+const o=G.out,v=id=>$(id).value.trim(),ex=[G.logo&&EN.x1,G.ribbon&&EN.x2,G.name&&EN.x3].filter(Boolean);
+logReq('quote','gift',{'Subject':v('q-sub'),'Company':v('q-co'),'Name':v('q-name'),'Phone':telVal('q-ct'),'Email':v('q-em'),'Boxes':o.q,'In each box':o.its.map(c=>c.n.en).join('; '),'Extras':ex.join('; ')||'None','Fast delivery':G.fast?'Yes':'No','Per box (AED)':Math.round(o.pb),'Total (AED)':Math.round(o.tot),'Ready in':EN[o.lk]})});
 
 /* retreats */
 const RS={pk:'r2'};
@@ -715,10 +837,12 @@ $('r-est').innerHTML=fill(tr('est'),{n,m:'<span style="white-space:nowrap">'+mon
 const notes=[];if(n&&(n<r.a||n>r.b))notes.push(fill(tr('rwarn'),{a:r.a,b:r.b}));if(m>=5&&m<=8)notes.push(tr('summer'));$('r-note').textContent=notes.join(' ');
 const v=id=>$(id).value.trim(),mf=new Intl.DateTimeFormat(L==='ar'?'ar-AE':'en-GB',{month:'long',timeZone:'UTC'});
 const msg=waMsg(tr('wa-r'),[['🏢','m-org',v('r-org')],['🏷️','m-type',tr('ty-'+$('r-type').value)],['⛺','m-pk',loc(r.n)],['👥','m-size',String(n)],['📅','m-mon',mf.format(new Date(Date.UTC(2027,m,1)))],['💰','m-est',money(r.p*n)],'',['📞','m-phone',telVal('r-ct')]]);
-$('r-msg').value=msg;$('r-send').href=waLink(msg)}
+$('r-msg').value=msg;$('r-send').href=waLink('ret',msg)}
 $('r-pk').addEventListener('change',e=>{RS.pk=e.target.value;calcR()});
 $('r-form').addEventListener('input',calcR);$('r-form').addEventListener('change',calcR);$('r-form').addEventListener('submit',e=>e.preventDefault());
-$('r-send').addEventListener('click',e=>{calcR();if(!$('r-org').value.trim()||!telNum('r-ct')){e.preventDefault();$('r-err').textContent=tr('err-ret');return}if(!telOk('r-ct')){e.preventDefault();$('r-err').textContent=tr('err-tel');return}$('r-err').textContent='';$('r-box').hidden=false});
+$('r-send').addEventListener('click',e=>{calcR();if(!$('r-org').value.trim()||!telNum('r-ct')){e.preventDefault();$('r-err').textContent=tr('err-ret');return}if(!telOk('r-ct')){e.preventDefault();$('r-err').textContent=tr('err-tel');return}$('r-err').textContent='';$('r-box').hidden=false;
+const r=R.find(x=>x.id===RS.pk),n=Math.max(0,parseInt($('r-size').value,10)||0),m=+$('r-mon').value;
+logReq('retreat','ret',{'Organisation':$('r-org').value.trim(),'Type':EN['ty-'+$('r-type').value],'Package':r.n.en,'Group size':n,'Month':new Intl.DateTimeFormat('en-GB',{month:'long',timeZone:'UTC'}).format(new Date(Date.UTC(2027,m,1))),'Estimate (AED)':r.p*n,'Phone':telVal('r-ct')})});
 
 /* team */
 function renderT(){
@@ -727,9 +851,10 @@ $('tgrid').innerHTML=[...TEAM].sort((a,b)=>loc(a.n).localeCompare(loc(b.n),L)).m
 /* feedback: each line of the visitor's text is bolded on its own, since WhatsApp bold stops at a line break */
 function fMsg(){const v=id=>$(id).value.trim(),t=v('f-text').split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>`*${l}*`).join('\n');
 return [tr('wa-f'),'','💬 '+t,...(v('f-name')?['',`🙋 ${tr('m-name')}: *${v('f-name')}*`]:[])].join('\n')}
-function updF(){const m=fMsg();$('f-msg').value=m;$('f-send').href=waLink(m)}
+function updF(){const m=fMsg();$('f-msg').value=m;$('f-send').href=waLink('fb',m)}
 $('f-form').addEventListener('input',updF);$('f-form').addEventListener('submit',e=>e.preventDefault());
-$('f-send').addEventListener('click',e=>{updF();if(!$('f-text').value.trim()){e.preventDefault();$('f-err').textContent=tr('err-fb');return}$('f-err').textContent='';$('f-box').hidden=false});
+$('f-send').addEventListener('click',e=>{updF();if(!$('f-text').value.trim()){e.preventDefault();$('f-err').textContent=tr('err-fb');return}$('f-err').textContent='';$('f-box').hidden=false;
+logReq('feedback','fb',{'Feedback':$('f-text').value.trim(),'Name':$('f-name').value.trim()})});
 
 /* survey */
 function renderS(){const cur=$('sq2').value||'sadu';$('sq2').innerHTML=W.map(w=>`<option value="${w.id}"${w.id===cur?' selected':''}>${loc(w.n)}</option>`).join('')}
@@ -737,9 +862,11 @@ function renderS(){const cur=$('sq2').value||'sadu';$('sq2').innerHTML=W.map(w=>
 function sMsg(){const ans=n=>{const i=document.querySelector(`input[name="${n}"]:checked`);return i?i.nextElementSibling.textContent:''};const sel=id=>$(id).options[$(id).selectedIndex].textContent;
 const b=a=>a?`*${a}*`:`_${tr('noans')}_`;
 return [tr('wa-s'),...[['🗓️','q1',ans('sq1')],['🎨','q2',sel('sq2')],['💰','q3',ans('sq3')],['🎁','q4',ans('sq4')],['📍','q5',sel('sq5')]].map(([e,q,a])=>`\n${e} ${tr(q)}\n${b(a)}`)].join('\n')}
-function updS(){const m=sMsg();$('s-msg').value=m;$('s-send').href=waLink(m)}
+function updS(){const m=sMsg();$('s-msg').value=m;$('s-send').href=waLink('fb',m)}
 $('sform').addEventListener('change',updS);$('sform').addEventListener('submit',e=>e.preventDefault());
-$('s-send').addEventListener('click',e=>{updS();if(!document.querySelector('input[name="sq1"]:checked')){e.preventDefault();$('s-err').textContent=tr('err-sv');return}$('s-err').textContent='';$('s-box').hidden=false});
+$('s-send').addEventListener('click',e=>{updS();if(!document.querySelector('input[name="sq1"]:checked')){e.preventDefault();$('s-err').textContent=tr('err-sv');return}$('s-err').textContent='';$('s-box').hidden=false;
+const pick=n=>{const i=document.querySelector(`input[name="${n}"]:checked`);return i?i.value:''},q3=pick('sq3'),q4=pick('sq4');
+logReq('survey','fb',{'Book outside the festival?':EN['a-'+pick('sq1')],'Craft':W.find(w=>w.id===$('sq2').value).n.en,'Would pay for 2 hours':q3?EN['p'+q3]:'','Company or school gifts?':q4?EN['a-'+q4]:'','Visiting from':EN[$('sq5').options[$('sq5').selectedIndex].dataset.t]})});
 
 /* copy */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const ta=$(b.dataset.copy);const done=()=>{b.textContent=tr('copied');setTimeout(()=>{b.textContent=tr('copy')},1800)};
@@ -748,21 +875,45 @@ try{navigator.clipboard.writeText(ta.value).then(done,()=>{ta.focus();ta.select(
 /* scene */
 const f2=n=>+n.toFixed(2);
 const starH=(x,y,r,d)=>{const s=f2(r*2.2),q=f2(r*6);return `<g class="st" transform="translate(${x} ${y})"><circle class="hit" r="12"/><use class="stb" href="#star" x="${-s}" y="${-s}" width="${f2(2*s)}" height="${f2(2*s)}" style="animation-delay:-${d}s"/><use class="ry" href="#rays" x="${-q}" y="${-q}" width="${f2(2*q)}" height="${f2(2*q)}"/></g>`};
-const S1=[[120,60,3.2,0],[260,120,2.6,.47],[420,40,3.2,.94],[560,150,2.4,1.41],[700,70,3.5,1.88],[820,210,2.4,2.35],[1130,90,3.2,2.82],[1080,300,2.2,3.29],[640,260,2.2,.16],[360,230,2.6,.63],[940,40,2.9,1.1],[180,300,2.1,1.57]];
+/* stars always out at night: x, y, size, twinkle delay; kept clear of the moon (1000,180) and the dunes */
+const S1=[[120,60,3.2,0],[260,120,2.6,.47],[420,40,3.2,.94],[560,150,2.4,1.41],[700,70,3.5,1.88],[820,210,2.4,2.35],[1130,90,3.2,2.82],[1080,300,2.2,3.29],[640,260,2.2,.16],[360,230,2.6,.63],[940,40,2.9,1.1],[180,300,2.1,1.57],
+[30,40,2.4,1.5],[40,150,2.3,2.1],[70,250,2.6,.55],[240,390,2.1,3.1],[300,22,2.2,.8],[440,180,2,2.75],[490,100,2.6,3],[500,330,2.3,1.35],[620,28,2.4,1.7],[720,330,2,2.2],[770,150,2.2,.35],[880,95,2,2.6],[860,300,2.4,.9],[1050,25,2,1.95],[1185,35,2.6,1.25],[1175,180,2.3,3.45]];
 $('stars1').innerHTML=S1.map(s=>starH(...s)).join('');
-{let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;let h='';for(let i=0;i<34;i++){const x=Math.round(rnd()*1200),y=Math.round(10+rnd()*400),r=+(1.1+rnd()*2.2).toFixed(1),d=(rnd()*3.6).toFixed(2);h+=starH(x,y,r,d)}$('stars2').innerHTML=h}
+/* more stars come out as you scroll */
+{let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;let h='';for(let i=0;i<52;i++){const x=Math.round(rnd()*1200),y=Math.round(10+rnd()*400),r=+(1.1+rnd()*2.2).toFixed(1),d=(rnd()*3.6).toFixed(2);h+=starH(x,y,r,d)}$('stars2').innerHTML=h}
 const tent=$('tent'),tgl=()=>{tent.classList.toggle('alt');doorSync()};
 tent.addEventListener('click',tgl);tent.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tgl()}});
 const hero=document.querySelector('.hero'),scn=document.querySelector('.scene');let shot=false,sraf=0;
+/* rug pieces: a click or tap lifts them for a moment (hover does it on a computer) */
+scn.addEventListener('click',e=>{const g=e.target.closest('.lift');if(!g)return;g.classList.add('up');clearTimeout(g._up);g._up=setTimeout(()=>g.classList.remove('up'),2200)});
+/* coconuts: each grows on its palm's fruit cluster and swings with it, wobbles, drops onto the crest of the middle dune, bounces,
+   then rolls right, faster and faster, off the edge. Its palm is swayed here too, on the same cycle, so the coconut stays on the moving cluster.
+   Times are in ms within one cycle; the roll turns the nut by the distance it travels, so it really rolls. Off when the visitor asks for less motion. */
+if(scn.animate&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))scn.querySelectorAll('.coco').forEach((el,i)=>{
+const [x,y,bx,by]=el.dataset.at.split(' ').map(Number),palm=$(el.dataset.palm),R=7.5,G=490,dur=[9000,12500][i]||11000,skip=[7000,9500][i]||0,K=[];
+/* the palm's lean in degrees: a slow swing plus quicker gusts, each repeating a whole number of times per cycle so the loop is seamless */
+const k=Math.round(dur/4500),m=Math.round(dur/1700),ph=i*1.9,lean=t=>3*Math.sin(2*Math.PI*k*t/dur+ph)+1.3*Math.sin(2*Math.PI*m*t/dur+2*ph);
+const PK=[];for(let t=0;t<dur;t+=125)PK.push({offset:t/dur,transform:`rotate(${f2(lean(t))}deg)`});PK.push({offset:1,transform:`rotate(${f2(lean(dur))}deg)`});
+/* where the fruit cluster is at time t: turned about the foot of the palm by the palm's lean */
+const hang=t=>{const a=lean(t)*Math.PI/180,dx=x-bx,dy=y-by;return[bx+dx*Math.cos(a)-dy*Math.sin(a),by+dx*Math.sin(a)+dy*Math.cos(a)]};
+const at=(t,px,py,a,s,ease)=>K.push({offset:t/dur,transform:`translate(${f2(px)}px,${f2(py)}px) rotate(${f2(a)}deg) scale(${s})`,easing:ease||'linear'});
+for(let t=0;t<2200;t+=100){const [px,py]=hang(t);at(t,px,py,t<700?0:9*Math.sin(2*Math.PI*(t-700)/600),t<700?f2(1-(1-t/700)**2):1)}
+const [x0,y0]=hang(2200);at(2200,x0,y0,0,1,'cubic-bezier(.5,0,1,.5)');at(2750,x0+4,G,40,1,'cubic-bezier(0,.5,.5,1)');at(2970,x0+12,G-13,70,1,'cubic-bezier(.5,0,1,.5)');at(3190,x0+20,G,100,1);
+const pts=[[x0+20,G],[1110,G+1],[1240,512]],seg=[];let S=0;for(let j=1;j<pts.length;j++){const L=Math.hypot(pts[j][0]-pts[j-1][0],pts[j][1]-pts[j-1][1]);seg.push([pts[j-1],pts[j],S,L]);S+=L}
+for(let j=1;j<=14;j++){const s=S*j/14,[p,q,s0,L]=seg.find(z=>s<=z[2]+z[3]+.001),f=(s-s0)/L;at(3190+2600*Math.pow(j/14,.7),p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f,100+s/R*180/Math.PI,1)}
+at(dur,1240,512,100+S/R*180/Math.PI,1);
+/* both start part-way through the cycle, so nothing waits at load: the first coconut grows after about 2 seconds, the second after about 3 */
+if(palm)palm.animate(PK,{duration:dur,delay:-skip,iterations:Infinity});
+el.animate(K,{duration:dur,delay:-skip,iterations:Infinity,fill:'both'})});
 function fitScene(){const W=scn.clientWidth,H=scn.clientHeight;if(!W||!H)return;scn.setAttribute('preserveAspectRatio',W<600||W/H>1.875?'xMidYMax slice':'xMidYMax meet');scn.setAttribute('viewBox',W<600?'-110 0 1200 640':'0 0 1200 640')}
 const sceneObs=new ResizeObserver(fitScene);sceneObs.observe(scn);fitScene();
 /* keep the dallah, its steam and the smoke below the hero text: in short windows the hero grows (--need) so the camp moves down.
    The camp is anchored to the hero's bottom and its scale depends only on the width, so the art moves down 1:1 with the extra height. */
 const heroT=document.querySelector('.hero-t'),pot=scn.querySelector('use[href="#i-coffee"]');
 function clearArt(){if(!hero.offsetHeight)return;if(innerWidth<=900||!pot){hero.style.removeProperty('--need');return}
-const p=pot.getBoundingClientRect(),m=pot.parentNode.getScreenCTM(),l=p.left-30*m.d,r=p.right+30*m.d;
+const p=pot.getBoundingClientRect(),m=scn.getScreenCTM(),l=p.left-30*m.d,r=p.right+30*m.d;
 /* highest point of the steam (rises 14 units) and smoke (rises 16), from their still shapes; getBBox ignores the animation */
-let top=p.top;scn.querySelectorAll('.steam,.smoke path').forEach(e=>{top=Math.min(top,m.d*(e.getBBox().y-(e.matches('.steam')?14:16)-2)+m.f)});
+let top=p.top;scn.querySelectorAll('.steam,.smoke path').forEach(e=>{const c=e.parentNode.getScreenCTM();top=Math.min(top,c.d*(e.getBBox().y-(e.matches('.steam')?14:16)-2)+c.f)});
 const rs=[];['.hero h1','.hero-t p'].forEach(s=>document.querySelectorAll(s).forEach(e=>{const g=document.createRange();g.selectNodeContents(e);rs.push(...g.getClientRects())}));
 heroT.querySelectorAll('a,button').forEach(e=>rs.push(e.getBoundingClientRect()));
 let d=-1e9;for(const b of rs)if(b.width&&b.right>l&&b.left<r)d=Math.max(d,b.bottom+14-top);
@@ -786,7 +937,7 @@ if(cur&&links.scrollWidth>links.clientWidth)cur.scrollIntoView({block:'nearest',
 setTitle();onScr()}
 window.addEventListener('hashchange',()=>route());
 
-function renderAll(){applyStatic();renderTel();applyTheme();renderW();renderM();renderG();syncG();renderR();calcR();renderS();updS();renderT();updF();if(dlg.open){bkDates();bkTimes();bkUpd()}}
+function renderAll(){applyStatic();renderFoot();renderTel();applyTheme();renderW();renderM();renderG();syncG();renderR();calcR();renderS();updS();renderT();updF();if(dlg.open){bkDates();bkTimes();bkUpd()}}
 $('lang').addEventListener('click',()=>{L=L==='en'?'ar':'en';try{localStorage.setItem('mm-lang',L)}catch(e){}renderAll()});
 route(true);setPre('nd');renderAll();
 }
