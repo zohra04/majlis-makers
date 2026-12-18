@@ -685,7 +685,8 @@ const nf=new Intl.NumberFormat('en-US');
 const money=n=>L==='ar'?nf.format(Math.round(n))+' درهم':'AED '+nf.format(Math.round(n));
 const loc=o=>o[L];
 const sep=()=>L==='ar'?'، ':', ';
-const waLink=(k,msg)=>'https://wa.me/'+WA[k][0]+'?text='+encodeURIComponent(msg);
+/* api.whatsapp.com/send, not wa.me: the wa.me redirect turns emoji into question marks in some WhatsApp apps */
+const waLink=(k,msg)=>'https://api.whatsapp.com/send?phone='+WA[k][0]+'&text='+encodeURIComponent(msg);
 /* WhatsApp message: greeting, then one line per row as "emoji Label: *value*" (WhatsApp shows *…* in bold); '' is a blank line between groups, false skips a row */
 const waMsg=(head,rows)=>[head,'',...rows.filter(r=>r!==false).map(r=>r?`${r[0]} ${tr(r[1])}: ${r[2]?`*${r[2]}*`:''}`.trimEnd():'')].join('\n');
 /* request log: when LOG_URL is set, a form that passes its checks also sends a copy to the Google Sheet (request-log.gs adds it as a row).
